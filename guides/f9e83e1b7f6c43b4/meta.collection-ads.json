@@ -1,0 +1,515 @@
+{
+  "schema_version": 1,
+  "release": "f9e83e1b7f6c43b4",
+  "guide": {
+    "feature_id": "meta.collection-ads",
+    "name": "Collection ads",
+    "vendor": "Meta",
+    "platform": "Paid Social",
+    "capability_ids": [
+      "meta.ads.guide.collection.collection-ad-format"
+    ],
+    "sections": [
+      {
+        "kind": "definition",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Collection is a mobile ad format that pairs one cover image or video with a grid of smaller product images. Tapping it opens a full-screen Instant Experience, so you cannot run it without building one.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.collection_creative",
+                "source_url": "https://www.facebook.com/business/help/1470043529695523",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a collection ad from Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              },
+              {
+                "source_id": "meta.ads.guide.collection",
+                "source_url": "https://www.facebook.com/business/ads-guide/update/collection",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Collection ad specifications",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "In Facebook Feed, the ad shows a cover image or video followed by three product images.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.guide.collection",
+                "source_url": "https://www.facebook.com/business/ads-guide/update/collection",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Collection ad specifications",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "It is a creative format, not an audience or bidding control. It sets what people see and where they land, and restricts no delivery.",
+            "status": "inferred",
+            "evidence": [],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "mechanism",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Tapping the cover image or video on mobile opens the full-screen Instant Experience, where people discover, browse and buy products.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.collection_creative",
+                "source_url": "https://www.facebook.com/business/help/1470043529695523",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a collection ad from Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Tapping one of the smaller product images opens a product page that you provide.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.collection_creative",
+                "source_url": "https://www.facebook.com/business/help/1470043529695523",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a collection ad from Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "The cover media comes from the first media asset in your Instant Experience. You can start from the Storefront, Lookbook or Customer Acquisition templates, or build a custom layout.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.guide.collection",
+                "source_url": "https://www.facebook.com/business/ads-guide/update/collection",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Collection ad specifications",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta states a required Instant Experience and a required landing page URL for this format. Facebook Feed specs: images JPG or PNG up to 30 MB; video MP4, MOV or GIF up to 4 GB; ratio 1.91:1 to 1:1; at least 1080 x 1080 pixels; primary text 125 characters; headline 40 characters.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.guide.collection",
+                "source_url": "https://www.facebook.com/business/ads-guide/update/collection",
+                "locator": "Technical requirements",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Collection ad specifications",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "use_cases",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Use it when you want mobile shoppers to move from discovery to purchase inside one full-screen catalogue-style experience, with product pages one tap away.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.collection_creative",
+                "source_url": "https://www.facebook.com/business/help/1470043529695523",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a collection ad from Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Do not rely on it when you cannot build or maintain an Instant Experience or supply product page URLs, because both are required.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.ads.guide.collection",
+                "source_url": "https://www.facebook.com/business/ads-guide/update/collection",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Collection ad specifications",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta's published specs for this format cover Facebook Feed only. Check each other placement before assuming the same creative rules apply.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.ads.guide.collection",
+                "source_url": "https://www.facebook.com/business/ads-guide/update/collection",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Collection ad specifications",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "setup",
+        "summary": "Meta documents the path up to choosing Collection in Format display options. The Instant Experience template list and the conversion-location settings are not fully captured here, and Meta says special ad category and pharmaceutical campaigns may see a different experience.",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Go to Meta Ads Manager and click + Create.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.collection_creative",
+                "source_url": "https://www.facebook.com/business/help/1470043529695523",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a collection ad from Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Select Awareness, Traffic or Engagement (or Leads or Sales) as your objective, then click Continue.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.collection_creative",
+                "source_url": "https://www.facebook.com/business/help/1470043529695523",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a collection ad from Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "At the ad set level, in the Conversion section, select a conversion location or performance goal.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.collection_creative",
+                "source_url": "https://www.facebook.com/business/help/1470043529695523",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a collection ad from Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "At the ad level, in Ad setup, choose Single image or video or Carousel under Format.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.collection_creative",
+                "source_url": "https://www.facebook.com/business/help/1470043529695523",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a collection ad from Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "In Destination, search for an existing Instant Experience, or click + Create new and pick a template.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.collection_creative",
+                "source_url": "https://www.facebook.com/business/help/1470043529695523",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a collection ad from Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Complete the Instant Experience and click Done.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.collection_creative",
+                "source_url": "https://www.facebook.com/business/help/1470043529695523",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a collection ad from Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "In Ad creative, click Set up creative, upload or select your image or video, complete the editor and click Save.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.collection_creative",
+                "source_url": "https://www.facebook.com/business/help/1470043529695523",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a collection ad from Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "In Ad experiences, turn on Site links or Products, click Edit next to Format display options and select Collection.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.collection_creative",
+                "source_url": "https://www.facebook.com/business/help/1470043529695523",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a collection ad from Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Check the Ad preview across placements, complete the rest of the ad and click Publish.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.collection_creative",
+                "source_url": "https://www.facebook.com/business/help/1470043529695523",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a collection ad from Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "kpis",
+        "summary": "",
+        "status": "inferred",
+        "claims": [
+          {
+            "text": "Click-through rate to product pages may rise if the cover and three product images show relevant items, because shoppers can tap straight to a product page. The trade-off is that tap-throughs on the cover consume attention in the Instant Experience rather than going to your site.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.guide.collection_creative",
+                "source_url": "https://www.facebook.com/business/help/1470043529695523",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a collection ad from Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Cost per purchase or lead may improve if the in-app browsing shortens the path to conversion. This depends on your Instant Experience quality and load speed, and it needs extra build effort. Meta publishes no uplift figures here, so test against a standard single-image ad.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.ads.guide.collection",
+                "source_url": "https://www.facebook.com/business/ads-guide/update/collection",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Collection ad specifications",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "relationships",
+        "summary": "Two other-platform counterparts are partial matches only; none is equivalent.",
+        "status": "documented",
+        "claims": []
+      },
+      {
+        "kind": "sources",
+        "summary": "Source checked: 2026-11-18.",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Meta Business Help Centre — Collection ad specifications: https://www.facebook.com/business/ads-guide/update/collection",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.guide.collection",
+                "source_url": "https://www.facebook.com/business/ads-guide/update/collection",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Collection ad specifications",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta Business Help Centre — Create a collection ad from Meta Ads Manager: https://www.facebook.com/business/help/1470043529695523",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.collection_creative",
+                "source_url": "https://www.facebook.com/business/help/1470043529695523",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a collection ad from Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta Business Help Centre — Create ad campaigns in Meta Ads Manager: https://www.facebook.com/business/help/621956575422138",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.ads",
+                "source_url": "https://www.facebook.com/business/help/621956575422138",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create ad campaigns in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "feature_id": "pin.max-width-collections-ads",
+        "name": "Max width collections ads",
+        "vendor": "Pinterest",
+        "kind": "partial_alternative",
+        "difference": "Pinterest uses a full-width hero image or video with secondary Pins beneath, each going to its own destination URL. Meta's hero opens an Instant Experience instead.",
+        "context": "Both pair a hero with product tiles in a mobile feed. Pinterest builds it from a collections Pin promoted in Ads Manager, so the structure differs.",
+        "evidence": [
+          {
+            "source_id": "pinterest.formats.collection",
+            "source_url": "https://help.pinterest.com/en-gb/business/article/max-width-collection-ads",
+            "locator": null,
+            "source_site": "Pinterest Help Centre",
+            "source_title": "Max Width collection ads",
+            "raw_sha256": null,
+            "cleaned_sha256": null
+          }
+        ],
+        "status": "documented"
+      },
+      {
+        "feature_id": "ga.shopping-ads",
+        "name": "Shopping ads",
+        "vendor": "Google Ads",
+        "kind": "related_not_equivalent",
+        "difference": "Google Shopping ads are generated from Merchant Center product data and show photo, title, price and store name. Meta collection ads use creative and an Instant Experience that you build.",
+        "context": "Both promote products, but Google's format is feed-driven and Meta's is a designed creative format.",
+        "evidence": [
+          {
+            "source_id": "google.shopping.standard",
+            "source_url": "https://support.google.com/google-ads/answer/2454022?hl=en",
+            "locator": null,
+            "source_site": "Google Ads Help",
+            "source_title": "About Shopping ads",
+            "raw_sha256": null,
+            "cleaned_sha256": null
+          }
+        ],
+        "status": "documented"
+      }
+    ],
+    "dependencies": {
+      "source_versions": {
+        "meta.ads.guide.collection": "4e799b876d606da3f3ec74869c887c75e00d855bc6facffbcf6f81b514ef5d48+4e799b876d606da3f3ec74869c887c75e00d855bc6facffbcf6f81b514ef5d48+4e799b876d606da3f3ec74869c887c75e00d855bc6facffbcf6f81b514ef5d48+89e0dca2acb3a53e859866ad178a1a5947237c08ed545e401ac1cffb094be153+89e0dca2acb3a53e859866ad178a1a5947237c08ed545e401ac1cffb094be153+4e799b876d606da3f3ec74869c887c75e00d855bc6facffbcf6f81b514ef5d48+4e799b876d606da3f3ec74869c887c75e00d855bc6facffbcf6f81b514ef5d48",
+        "meta.guide.ads": "b69cb470431f6ba931457e313eb6ba4bc74af0a34dd23513dc01441fd557d97e+b69cb470431f6ba931457e313eb6ba4bc74af0a34dd23513dc01441fd557d97e",
+        "meta.guide.collection_creative": "57b5d33edd4e181a22546d5efd27df196ff4414c155fc0e54c0855d0806a2265+57b5d33edd4e181a22546d5efd27df196ff4414c155fc0e54c0855d0806a2265"
+      },
+      "grouping_version": "2026-12-08",
+      "prompt_version": "writer-shared-579f20b9065c",
+      "schema_version": "2",
+      "model": "claude-code:sonnet",
+      "verifier_model": "deepseek/deepseek-v4.1-flash",
+      "verifier_prompt_version": "verifier-v4",
+      "section_prompt_versions": {
+        "definition": "writer-definition-5bc7cc283105",
+        "kpis": "writer-kpis-fcfc751f8359",
+        "mechanism": "writer-mechanism-e4408a5399ab",
+        "relationships": "writer-relationships-ecfd6985fb41",
+        "setup": "writer-setup-3d1f6a765fad",
+        "sources": "writer-sources-0dd311f7372a",
+        "use_cases": "writer-use-cases-fcfc751f8359"
+      },
+      "related_feature_ids": []
+    },
+    "schema_version": 1,
+    "generated_at": "2026-12-15T03:30:25.995937Z",
+    "source_checked_at": "2026-11-18T07:53:57.111708Z",
+    "verified_at": "2026-12-15T03:30:25.995937Z"
+  }
+}

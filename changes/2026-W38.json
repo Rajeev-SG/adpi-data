@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "week": "2026-W38",
+  "generated_at": "2026-12-14T06:33:01.938704+00:00",
+  "feed_cap": 20,
+  "events": [
+    {
+      "platform": "Google Ads",
+      "fact_id": "google.enhanced_conversions.leads.setup_gtm.unified-enhanced-conversions-setting",
+      "name": "Unified enhanced conversions setting",
+      "change_kind": "deprecation_migration",
+      "summary": "Unified enhanced conversions setting: source now states \"Enhanced conversions for web and leads combined into a single on/off setting; starting April 2026 Google Ads accepts user-provided data from website tags, Data\".",
+      "source_url": "https://support.google.com/google-ads/answer/11347292?hl=en",
+      "week": "2026-W38",
+      "first_observed": "2026-09-20"
+    },
+    {
+      "platform": "Google Ads",
+      "fact_id": "google.enhanced_conversions.web.setup_tag.unified-enhanced-conversions-setting",
+      "name": "Unified enhanced conversions setting",
+      "change_kind": "deprecation_migration",
+      "summary": "Unified enhanced conversions setting: source now states \"Enhanced conversions for web and leads are combined into a single on/off setting. Starting from April 2026, Google Ads accepts user-provided data from website t\".",
+      "source_url": "https://support.google.com/google-ads/answer/13258081?hl=en",
+      "week": "2026-W38",
+      "first_observed": "2026-09-20"
+    },
+    {
+      "platform": "AI Max for Search",
+      "fact_id": "google.search.ai_max.setup.text-customization",
+      "name": "Text customization",
+      "change_kind": "deprecation_migration",
+      "summary": "Text customization: source now states \"Generates customized assets from domain content, landing pages, existing ads, keywords and assets based on each ad's unique context; enabled by default, and dis\".",
+      "source_url": "https://support.google.com/google-ads/answer/15909989?hl=en",
+      "week": "2026-W38",
+      "first_observed": "2026-09-20"
+    },
+    {
+      "platform": "AI Max for Search",
+      "fact_id": "google.search.ai_max.faq.ai-max-for-search-campaigns",
+      "name": "AI Max for Search campaigns",
+      "change_kind": "maturity_change",
+      "summary": "AI Max for Search campaigns: maturity changed from live to beta.",
+      "source_url": "https://support.google.com/google-ads/answer/15913066?hl=en",
+      "week": "2026-W38",
+      "first_observed": "2026-09-16"
+    },
+    {
+      "platform": "AI Max for Search",
+      "fact_id": "google.search.ai_max.how_it_works.text-customization",
+      "name": "Text customization",
+      "change_kind": "maturity_change",
+      "summary": "Text customization: maturity changed from live to migrating.",
+      "source_url": "https://support.google.com/google-ads/answer/15910187?hl=en",
+      "week": "2026-W38",
+      "first_observed": "2026-09-16"
+    },
+    {
+      "platform": "Paid Social",
+      "fact_id": "meta.brand_safety.inventory_filter.inventory-filter-for-audience-network-ads",
+      "name": "Inventory filter for Audience Network ads",
+      "change_kind": "maturity_change",
+      "summary": "Inventory filter for Audience Network ads: maturity changed from live to beta.",
+      "source_url": "https://www.facebook.com/business/help/3001448133206080",
+      "week": "2026-W38",
+      "first_observed": "2026-09-16"
+    },
+    {
+      "platform": "Paid Social",
+      "fact_id": "meta.brand_safety.inventory_filter.inventory-filter-for-feed-ads",
+      "name": "Inventory filter for Feed ads",
+      "change_kind": "maturity_change",
+      "summary": "Inventory filter for Feed ads: maturity changed from live to beta.",
+      "source_url": "https://www.facebook.com/business/help/3001448133206080",
+      "week": "2026-W38",
+      "first_observed": "2026-09-16"
+    },
+    {
+      "platform": "Paid Social",
+      "fact_id": "meta.brand_safety.inventory_filter.inventory-filter-for-in-content-ads",
+      "name": "Inventory filter for in-content ads",
+      "change_kind": "maturity_change",
+      "summary": "Inventory filter for in-content ads: maturity changed from live to beta.",
+      "source_url": "https://www.facebook.com/business/help/3001448133206080",
+      "week": "2026-W38",
+      "first_observed": "2026-09-16"
+    },
+    {
+      "platform": "Paid Media",
+      "fact_id": "pinterest.bidding.learning_mode.learning-mode",
+      "name": "Learning mode",
+      "change_kind": "maturity_change",
+      "summary": "Learning mode: maturity changed from pilot to beta.",
+      "source_url": "https://help.pinterest.com/en-gb/business/article/learning-mode",
+      "week": "2026-W38",
+      "first_observed": "2026-09-16"
+    },
+    {
+      "platform": "Paid Media",
+      "fact_id": "pinterest.formats.premiere_spotlight.premiere-spotlight-category-takeover",
+      "name": "Premiere Spotlight Category Takeover",
+      "change_kind": "maturity_change",
+      "summary": "Premiere Spotlight Category Takeover: maturity changed from live to allowlist.",
+      "source_url": "https://help.pinterest.com/en-gb/business/article/premiere-spotlight",
+      "week": "2026-W38",
+      "first_observed": "2026-09-16"
+    },
+    {
+      "platform": "Paid Media",
+      "fact_id": "pinterest.formats.premiere_spotlight.premiere-spotlight-on-search",
+      "name": "Premiere Spotlight on search",
+      "change_kind": "maturity_change",
+      "summary": "Premiere Spotlight on search: maturity changed from live to allowlist.",
+      "source_url": "https://help.pinterest.com/en-gb/business/article/premiere-spotlight",
+      "week": "2026-W38",
+      "first_observed": "2026-09-16"
+    },
+    {
+      "platform": "Shopping",
+      "fact_id": "pinterest.shopping.product_groups.save-product-groups-to-boards",
+      "name": "Save product groups to boards",
+      "change_kind": "maturity_change",
+      "summary": "Save product groups to boards: maturity changed from live to allowlist.",
+      "source_url": "https://help.pinterest.com/en-gb/business/article/manage-your-product-groups",
+      "week": "2026-W38",
+      "first_observed": "2026-09-16"
+    },
+    {
+      "platform": "Search Ads Campaign",
+      "fact_id": "tiktok.search.topsearch.topsearch-cpm-billing",
+      "name": "TopSearch CPM billing",
+      "change_kind": "maturity_change",
+      "summary": "TopSearch CPM billing: maturity changed from live to allowlist.",
+      "source_url": "https://ads.tiktok.com/resources/help/article/about-topsearch?lang=en",
+      "week": "2026-W38",
+      "first_observed": "2026-09-16"
+    },
+    {
+      "platform": "Google Ads",
+      "fact_id": "google.ads.maximize_conversions.target-cpa-bidding",
+      "name": "Target CPA bidding",
+      "change_kind": "maturity_change",
+      "summary": "Target CPA bidding: maturity changed from live to migrating.",
+      "source_url": "https://support.google.com/google-ads/answer/7381968?hl=en",
+      "week": "2026-W38",
+      "first_observed": "2026-09-20"
+    },
+    {
+      "platform": "Google Ads",
+      "fact_id": "google.ads.maximize_conversions.target-roas-bidding",
+      "name": "Target ROAS bidding",
+      "change_kind": "maturity_change",
+      "summary": "Target ROAS bidding: maturity changed from live to migrating.",
+      "source_url": "https://support.google.com/google-ads/answer/7381968?hl=en",
+      "week": "2026-W38",
+      "first_observed": "2026-09-20"
+    },
+    {
+      "platform": "Google Ads",
+      "fact_id": "google.enhanced_conversions.leads.setup_gtm.offline-conversion-import",
+      "name": "Offline conversion import",
+      "change_kind": "maturity_change",
+      "summary": "Offline conversion import: maturity changed from migrating to deprecated.",
+      "source_url": "https://support.google.com/google-ads/answer/11347292?hl=en",
+      "week": "2026-W38",
+      "first_observed": "2026-09-20"
+    },
+    {
+      "platform": "Search",
+      "fact_id": "google.search.brand_inclusions.ad-group-level-brand-inclusions",
+      "name": "Ad group-level brand inclusions",
+      "change_kind": "maturity_change",
+      "summary": "Ad group-level brand inclusions: maturity changed from live to migrating.",
+      "source_url": "https://support.google.com/google-ads/answer/14453047?hl=en",
+      "week": "2026-W38",
+      "first_observed": "2026-09-20"
+    },
+    {
+      "platform": "Search Ads Campaign",
+      "fact_id": "tiktok.search.availability.search-feed-placement",
+      "name": "Search Feed placement",
+      "change_kind": "market_eligibility_change",
+      "summary": "Search Feed placement: market availability changed from US, CA, GB, DE, FR, IT, ES, MX, BR, SA, AU to JP, KR.",
+      "source_url": "https://ads.tiktok.com/help/article/search-ads-campaign-availability?lang=en",
+      "week": "2026-W38",
+      "first_observed": "2026-09-16"
+    },
+    {
+      "platform": "Paid Social",
+      "fact_id": "meta.advanced_matching.best_practices.automatic-advanced-matching-increases-custom-audience-size",
+      "name": "Automatic advanced matching increases custom audience size",
+      "change_kind": "capability_added",
+      "summary": "Automatic advanced matching increases custom audience size: first documented as live.",
+      "source_url": "https://www.facebook.com/business/help/930861050579797",
+      "week": "2026-W38",
+      "first_observed": "2026-09-17"
+    },
+    {
+      "platform": "Paid Social",
+      "fact_id": "meta.advanced_matching.manual.manual-advanced-matching-implementation",
+      "name": "Manual advanced matching implementation",
+      "change_kind": "capability_added",
+      "summary": "Manual advanced matching implementation: first documented as live.",
+      "source_url": "https://developers.facebook.com/docs/meta-pixel/advanced/advanced-matching/",
+      "week": "2026-W38",
+      "first_observed": "2026-09-17"
+    }
+  ],
+  "counts": {
+    "considered": 4253,
+    "published": 20,
+    "noise": 787,
+    "bulk_run": 3366,
+    "flip": 2,
+    "unstable": 10,
+    "unevidenced": 42,
+    "no_source": 0,
+    "over_cap": 26
+  }
+}

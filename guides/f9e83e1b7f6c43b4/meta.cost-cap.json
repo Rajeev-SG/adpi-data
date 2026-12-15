@@ -1,0 +1,537 @@
+{
+  "schema_version": 1,
+  "release": "f9e83e1b7f6c43b4",
+  "guide": {
+    "feature_id": "meta.cost-cap",
+    "name": "Cost cap bidding",
+    "vendor": "Meta",
+    "platform": "Paid Social",
+    "capability_ids": [
+      "meta.ads.campaign_bid_strategy.cost-cap-bidding"
+    ],
+    "sections": [
+      {
+        "kind": "definition",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Cost cap is a Meta bid strategy that aims to get the most results from your budget while keeping your average cost per optimisation event at or near an amount you set. It is a cost guardrail, not a guaranteed price on every result.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": "Field bid_strategy",
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              },
+              {
+                "source_id": "meta.guide.cost_per_result_goal",
+                "source_url": "https://www.facebook.com/business/help/272336376749096",
+                "locator": "How Cost per result goal works",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About cost per result goal bid strategy",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "It is a control on bidding, not an audience signal. Meta's help page describes the same mechanism as a cost per result goal, so you may see either wording.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.cost_per_result_goal",
+                "source_url": "https://www.facebook.com/business/help/272336376749096",
+                "locator": "How Cost per result goal works",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About cost per result goal bid strategy",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "mechanism",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "The strategy works from each ad set's optimisation goal and limits the actual average cost per optimisation event to the amount you set.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": "Field bid_strategy",
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "The cost cap value is entered per ad set, in the bid amount field, for each ad set in the campaign.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": "applicable condition (prerequisite)",
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Campaign-level bid strategy applies when campaign budget optimisation is on and the buying type is Auction. Without campaign budget optimisation, the bid strategy is read at ad set level.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": "Field bid_strategy",
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta adjusts bids up or down per auction and aims to keep your weekly average near your goal. Day-to-day cost will fluctuate, so judge it on weekly averages and wait at least 7 days after a change.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.cost_per_result_goal",
+                "source_url": "https://www.facebook.com/business/help/272336376749096",
+                "locator": "How Cost per result goal works",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About cost per result goal bid strategy",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Each bid strategy may be available only for certain optimisation goals. Meta does not list which goals support cost cap in the material reviewed.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": "applicable condition (eligibility)",
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "use_cases",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Use it when you have a cost-per-acquisition target and want to scale conversions with a cost guardrail, and when holding a specific cost matters more to you than spending the full budget.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.cost_per_result_goal",
+                "source_url": "https://www.facebook.com/business/help/272336376749096",
+                "locator": "How Cost per result goal works",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About cost per result goal bid strategy",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              },
+              {
+                "source_id": "meta.guide.cost_per_result_goal",
+                "source_url": "https://www.facebook.com/business/help/272336376749096",
+                "locator": "How Cost per result goal and Highest volume bid strategies differ",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About cost per result goal bid strategy",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Do not rely on it when you must spend the full budget. In a competitive market it may underspend to protect your cost target. Highest volume prioritises full spend but gives no cost guarantee.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.cost_per_result_goal",
+                "source_url": "https://www.facebook.com/business/help/272336376749096",
+                "locator": "How Cost per result goal and Highest volume bid strategies differ",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About cost per result goal bid strategy",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Do not rely on it when an ad set gets few conversions. Meta says it works best with at least 50-100 weekly conversions, and your actual weekly cost may still differ from the goal.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.cost_per_result_goal",
+                "source_url": "https://www.facebook.com/business/help/272336376749096",
+                "locator": "How Cost per result goal works",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About cost per result goal bid strategy",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "If you are below the conversion threshold, Meta suggests broadening the audience, increasing the budget or raising the cost goal.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.cost_per_result_goal",
+                "source_url": "https://www.facebook.com/business/help/272336376749096",
+                "locator": "How Cost per result goal works",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About cost per result goal bid strategy",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "setup",
+        "summary": "Meta's developer reference documents the settings and fields involved, but Meta's page give no Ads Manager menu path, so the steps below stop at the settings and do not name screens.",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Create the campaign with the Auction buying type.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": "Field bid_strategy",
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Turn on campaign budget optimisation, which is what makes the bid strategy apply at campaign level.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": "Field bid_strategy",
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Set the campaign bid strategy to cost cap (COST_CAP in the API).",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": "Field bid_strategy",
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Choose an optimisation goal for each ad set that supports cost cap.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": "applicable condition (eligibility)",
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Enter your cost cap amount in the bid amount field of every ad set in the campaign.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": "applicable condition (prerequisite)",
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "If the campaign has more than 70 ad sets under campaign budget optimisation, you cannot edit the bid strategy or turn the budget optimisation off, so settle these choices first.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": "applicable condition (eligibility)",
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Wait at least 7 days after any change before judging results against weekly averages.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.cost_per_result_goal",
+                "source_url": "https://www.facebook.com/business/help/272336376749096",
+                "locator": "How Cost per result goal works",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About cost per result goal bid strategy",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "kpis",
+        "summary": "",
+        "status": "inferred",
+        "claims": [
+          {
+            "text": "Cost per result: if your cap is realistic for the auction and ad sets have enough conversions, average cost per result should stay closer to the cap, because bids are adjusted per auction. The trade-off is that a tight cap can cut delivery and leave budget unspent.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.guide.cost_per_result_goal",
+                "source_url": "https://www.facebook.com/business/help/272336376749096",
+                "locator": "How Cost per result goal and Highest volume bid strategies differ",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About cost per result goal bid strategy",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Conversion volume: raising the cap may let the system bid higher and win more auctions, which can increase volume at a higher average cost. Lowering it does the reverse. Results are attributed, not proven incremental, and no uplift is guaranteed.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.guide.cost_per_result_goal",
+                "source_url": "https://www.facebook.com/business/help/272336376749096",
+                "locator": "How Cost per result goal works",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About cost per result goal bid strategy",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Budget spend: if the cap is set below what the market allows, spend may fall short of budget. Track spend against budget alongside cost per result.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.guide.cost_per_result_goal",
+                "source_url": "https://www.facebook.com/business/help/272336376749096",
+                "locator": "How Cost per result goal and Highest volume bid strategies differ",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About cost per result goal bid strategy",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "relationships",
+        "summary": "Three partial or related counterparts exist, one per other platform. None is a like-for-like match.",
+        "status": "documented",
+        "claims": []
+      },
+      {
+        "kind": "sources",
+        "summary": "Source checked: 2026-11-17.",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Meta for Developers — Ad Campaign bid strategies: https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta Business Help Centre — About cost per result goal bid strategy: https://www.facebook.com/business/help/272336376749096",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.cost_per_result_goal",
+                "source_url": "https://www.facebook.com/business/help/272336376749096",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About cost per result goal bid strategy",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "feature_id": "ga.target-cpa-bidding",
+        "name": "Target CPA",
+        "vendor": "Google Ads",
+        "kind": "partial_alternative",
+        "difference": "Google describes Target CPA as maximising conversions at a target CPA, treating all conversions equally. Meta's cost cap limits average cost per optimisation event and is set per ad set. Google's page does not describe cost cap's per-ad-set entry or its possible underspend.",
+        "context": "Closest conceptual match for a CPA-target strategy; check each platform's own conversion counting before comparing.",
+        "evidence": [
+          {
+            "source_id": "google.search.troas",
+            "source_url": "https://support.google.com/google-ads/answer/6268637?hl=en",
+            "locator": null,
+            "source_site": "Google Ads Help",
+            "source_title": "About Target ROAS bidding",
+            "raw_sha256": null,
+            "cleaned_sha256": null
+          }
+        ],
+        "status": "documented"
+      },
+      {
+        "feature_id": "tt.cost-cap",
+        "name": "Cost Cap",
+        "vendor": "TikTok",
+        "kind": "related_not_equivalent",
+        "difference": "TikTok's page only states that Cost Cap is an available bidding strategy for Smart+ Traffic campaigns. It documents no mechanics, so you cannot treat it as equivalent to Meta's cost cap.",
+        "context": "Same name, different campaign type. Confirm behaviour in TikTok's own settings before planning around it.",
+        "evidence": [
+          {
+            "source_id": "tiktok.smart_plus.traffic_campaigns",
+            "source_url": "https://ads.tiktok.com/resources/help/article/about-smart-plus-traffic-campaigns?lang=en",
+            "locator": null,
+            "source_site": "TikTok Ads Help Center",
+            "source_title": "About Smart+ Traffic Campaigns",
+            "raw_sha256": null,
+            "cleaned_sha256": null
+          }
+        ],
+        "status": "documented"
+      },
+      {
+        "feature_id": "pin.custom-bidding",
+        "name": "Custom bidding",
+        "vendor": "Pinterest",
+        "kind": "related_not_equivalent",
+        "difference": "Pinterest's Custom option in Optimisation and delivery settings lets you manually control how much you bid. Meta's cost cap instead limits average cost per optimisation event and lets the system adjust bids.",
+        "context": "Both give you a bid lever, but Pinterest's is manual bid control, not a cost-per-result guardrail.",
+        "evidence": [
+          {
+            "source_id": "pinterest.structure.ad_groups",
+            "source_url": "https://help.pinterest.com/en-gb/business/article/create-ad-group",
+            "locator": null,
+            "source_site": "Pinterest Help Centre",
+            "source_title": "Create an ad group",
+            "raw_sha256": null,
+            "cleaned_sha256": null
+          }
+        ],
+        "status": "documented"
+      }
+    ],
+    "dependencies": {
+      "source_versions": {
+        "meta.ads.campaign_bid_strategy": "f60bbb67ef1f60798b024f841eac77fef6dafa347cbc3c058499ff940c52d294+f60bbb67ef1f60798b024f841eac77fef6dafa347cbc3c058499ff940c52d294+f60bbb67ef1f60798b024f841eac77fef6dafa347cbc3c058499ff940c52d294+f60bbb67ef1f60798b024f841eac77fef6dafa347cbc3c058499ff940c52d294+f60bbb67ef1f60798b024f841eac77fef6dafa347cbc3c058499ff940c52d294+f60bbb67ef1f60798b024f841eac77fef6dafa347cbc3c058499ff940c52d294+f60bbb67ef1f60798b024f841eac77fef6dafa347cbc3c058499ff940c52d294",
+        "meta.guide.cost_per_result_goal": "c973926bdd5c43b3dbda98e76de49424b993c2a56088c8d97424a4da27d77ec9+c973926bdd5c43b3dbda98e76de49424b993c2a56088c8d97424a4da27d77ec9"
+      },
+      "grouping_version": "2026-12-08",
+      "prompt_version": "writer-shared-579f20b9065c",
+      "schema_version": "2",
+      "model": "claude-code:sonnet",
+      "verifier_model": "deepseek/deepseek-v4.1-flash",
+      "verifier_prompt_version": "verifier-v4",
+      "section_prompt_versions": {
+        "definition": "writer-definition-5bc7cc283105",
+        "kpis": "writer-kpis-fcfc751f8359",
+        "mechanism": "writer-mechanism-e4408a5399ab",
+        "relationships": "writer-relationships-ecfd6985fb41",
+        "setup": "writer-setup-3d1f6a765fad",
+        "sources": "writer-sources-0dd311f7372a",
+        "use_cases": "writer-use-cases-fcfc751f8359"
+      },
+      "related_feature_ids": []
+    },
+    "schema_version": 1,
+    "generated_at": "2026-12-15T03:30:25.995937Z",
+    "source_checked_at": "2026-11-17T23:15:01.670975Z",
+    "verified_at": "2026-12-15T03:30:25.995937Z"
+  }
+}

@@ -1,0 +1,471 @@
+{
+  "schema_version": 1,
+  "release": "f9e83e1b7f6c43b4",
+  "guide": {
+    "feature_id": "meta.leads-objective",
+    "name": "Leads objective",
+    "vendor": "Meta",
+    "platform": "Paid Social",
+    "capability_ids": [
+      "meta.ads.guide.image.leads-objective-for-image-ads"
+    ],
+    "sections": [
+      {
+        "kind": "definition",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Leads is one of Meta's six simplified campaign objectives. It replaces the older Lead generation objective and covers former Conversions and Messages campaigns, so you must now pick a conversion location to say where the lead happens.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.campaign",
+                "source_url": "https://www.facebook.com/business/help/1438417719786914",
+                "locator": "Recreate a campaign that used an original ad objective in Ads Manager",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "How to choose an ad objective in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              },
+              {
+                "source_id": "meta.ads.guide.image",
+                "source_url": "https://www.facebook.com/business/ads-guide/update/image",
+                "locator": "Choose an objective",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Image ad specifications",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "You choose it at campaign level, where you set the overall goal, such as generating leads.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.ads",
+                "source_url": "https://www.facebook.com/business/help/621956575422138",
+                "locator": "Campaign level in Meta Ads Manager",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create ad campaigns in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "It is a campaign-level goal setting, not an audience or delivery restriction. The conversion location and event you add beneath it tell Meta what outcome to optimise for.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.guide.conversion_locations",
+                "source_url": "https://www.facebook.com/business/help/2035196646663270",
+                "locator": "(none)",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Available conversion locations and events by objective in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "mechanism",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Most objectives now require a conversion location, which is where the outcome happens. Depending on the location, you then choose a conversion event, which tells Meta the action you want people to take. Not every location needs an event.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.conversion_locations",
+                "source_url": "https://www.facebook.com/business/help/2035196646663270",
+                "locator": "(none)",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Available conversion locations and events by objective in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "For Leads, the documented locations are Website, Website and calls, Website and instant forms, Instant forms, Messenger, Instagram, Calls, Instant forms and Messenger, WhatsApp and App.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.conversion_locations",
+                "source_url": "https://www.facebook.com/business/help/2035196646663270",
+                "locator": "Leads",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Available conversion locations and events by objective in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Website offers events such as lead, complete registration, contact, schedule and submit application. Website and instant forms uses Lead. Instant forms and the messaging and calls locations need no event.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.conversion_locations",
+                "source_url": "https://www.facebook.com/business/help/2035196646663270",
+                "locator": "Leads",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Available conversion locations and events by objective in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Leads is listed as a supported objective for image ads in Facebook Feed.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.guide.image",
+                "source_url": "https://www.facebook.com/business/ads-guide/update/image",
+                "locator": "Supported objectives: \"Leads\"",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Image ad specifications",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "use_cases",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Use it when your goal is a lead outcome, such as a form submission, registration, call or message, and you can name the place it happens: website, instant form, Messenger, WhatsApp, calls or app.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.guide.conversion_locations",
+                "source_url": "https://www.facebook.com/business/help/2035196646663270",
+                "locator": "Leads",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Available conversion locations and events by objective in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Use it when you are rebuilding an old Lead generation campaign, or an old Conversions campaign aimed at a website or app lead. Meta maps both to Leads.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.campaign",
+                "source_url": "https://www.facebook.com/business/help/1438417719786914",
+                "locator": "Recreate a campaign that used an original ad objective in Ads Manager",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "How to choose an ad objective in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Do not rely on it when your goal is purchases or catalogue sales. Meta maps Conversions to Sales or Engagement for those outcomes, and Catalogue sales to Sales.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.campaign",
+                "source_url": "https://www.facebook.com/business/help/1438417719786914",
+                "locator": "Recreate a campaign that used an original ad objective in Ads Manager",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "How to choose an ad objective in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Do not rely on it to carry over old settings automatically. Meta says Ads Manager now asks you to choose these settings yourself, so check the conversion location before launch.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.campaign",
+                "source_url": "https://www.facebook.com/business/help/1438417719786914",
+                "locator": "Match ad goals to Ads Manager campaign objectives",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "How to choose an ad objective in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "setup",
+        "summary": "Meta documents the objective choice and the conversion location and event options. The exact menu labels and later steps are not covered, so this path stops there.",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "In Meta Ads Manager, start creating a campaign and, at campaign level, select Leads as the objective.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.guide.image",
+                "source_url": "https://www.facebook.com/business/ads-guide/update/image",
+                "locator": "Choose an objective",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Image ad specifications",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              },
+              {
+                "source_id": "meta.guide.ads",
+                "source_url": "https://www.facebook.com/business/help/621956575422138",
+                "locator": "Campaign level in Meta Ads Manager",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create ad campaigns in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Choose a conversion location that matches where you want the lead to happen, such as Website, Instant forms or Messenger.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.conversion_locations",
+                "source_url": "https://www.facebook.com/business/help/2035196646663270",
+                "locator": "Leads",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Available conversion locations and events by objective in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Where the location requires one, choose a conversion event. For Website and instant forms the event is Lead; Instant forms need none.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.conversion_locations",
+                "source_url": "https://www.facebook.com/business/help/2035196646663270",
+                "locator": "Leads",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Available conversion locations and events by objective in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "kpis",
+        "summary": "",
+        "status": "inferred",
+        "claims": [
+          {
+            "text": "Cost per lead: if you pick a conversion event that matches the lead action you value, such as Lead rather than View content, Meta can optimise towards that action, which may lower cost per lead. The trade-off is that a narrow event may deliver fewer results.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.guide.conversion_locations",
+                "source_url": "https://www.facebook.com/business/help/2035196646663270",
+                "locator": "(none)",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Available conversion locations and events by objective in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Lead volume: the conversion location sets where people complete the action. Instant forms keep people on Meta and need no event, while Website needs a tracked event. Volume and lead quality can differ by location, so compare them in your own reporting. Meta publishes no uplift figures here.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.guide.conversion_locations",
+                "source_url": "https://www.facebook.com/business/help/2035196646663270",
+                "locator": "Leads",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Available conversion locations and events by objective in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "relationships",
+        "summary": "Pinterest has a comparable objective; TikTok's lead objective is a different, search-only context.",
+        "status": "inferred",
+        "claims": []
+      },
+      {
+        "kind": "sources",
+        "summary": "Source checked: 2026-11-30.",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Meta Business Help Centre — How to choose an ad objective in Meta Ads Manager: https://www.facebook.com/business/help/1438417719786914",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.campaign",
+                "source_url": "https://www.facebook.com/business/help/1438417719786914",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "How to choose an ad objective in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta Business Help Centre — Available conversion locations and events by objective in Meta Ads Manager: https://www.facebook.com/business/help/2035196646663270",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.conversion_locations",
+                "source_url": "https://www.facebook.com/business/help/2035196646663270",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Available conversion locations and events by objective in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta Business Help Centre — Create ad campaigns in Meta Ads Manager: https://www.facebook.com/business/help/621956575422138",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.ads",
+                "source_url": "https://www.facebook.com/business/help/621956575422138",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create ad campaigns in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta Business Help Centre — Image ad specifications: https://www.facebook.com/business/ads-guide/update/image",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.guide.image",
+                "source_url": "https://www.facebook.com/business/ads-guide/update/image",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Image ad specifications",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "feature_id": "pin.leads-objective",
+        "name": "Leads objective",
+        "vendor": "Pinterest",
+        "kind": "partial_alternative",
+        "difference": "Pinterest's Leads objective drives non-transactional outcomes such as sign-ups and leads and replaces its legacy Conversions objective for non-transactional events. Meta's Leads also asks you to choose a conversion location, such as instant forms, calls or messaging apps, which Pinterest's page does not describe.",
+        "context": "Both are lead-focused objectives for non-purchase outcomes. Treat them as similar in intent, not as identical settings.",
+        "evidence": [
+          {
+            "source_id": "pinterest.objectives.simplified",
+            "source_url": "https://help.pinterest.com/en-gb/business/article/simplified-objectives",
+            "locator": null,
+            "source_site": "Pinterest Help Centre",
+            "source_title": "Simplified objectives",
+            "raw_sha256": null,
+            "cleaned_sha256": null
+          }
+        ],
+        "status": "documented"
+      },
+      {
+        "feature_id": "tt.lead-generation-objective-search-ads",
+        "name": "Lead Generation objective (Search Ads)",
+        "vendor": "TikTok",
+        "kind": "related_not_equivalent",
+        "difference": "TikTok lists Lead Generation as a supported objective for its Search Ads campaign type only. Meta's Leads objective is set at campaign level with a conversion location and event, and TikTok's page documents no equivalent.",
+        "context": "Use it only as a loose reference when planning search-based lead campaigns on TikTok.",
+        "evidence": [
+          {
+            "source_id": "tiktok.search.setup",
+            "source_url": "https://ads.tiktok.com/help/article/how-to-set-up-a-search-ads-campaign-in-tiktok-ads-manager?lang=en",
+            "locator": null,
+            "source_site": "TikTok Ads Help Center",
+            "source_title": "Set up a Search Ads Campaign",
+            "raw_sha256": null,
+            "cleaned_sha256": null
+          }
+        ],
+        "status": "documented"
+      }
+    ],
+    "dependencies": {
+      "source_versions": {
+        "meta.ads.guide.image": "b1e9f410ea8f1f34dd1876c29dec3b21ec141481768f0ec282aaf477ab598fe3+b1e9f410ea8f1f34dd1876c29dec3b21ec141481768f0ec282aaf477ab598fe3+b1e9f410ea8f1f34dd1876c29dec3b21ec141481768f0ec282aaf477ab598fe3",
+        "meta.guide.ads": "b69cb470431f6ba931457e313eb6ba4bc74af0a34dd23513dc01441fd557d97e+b69cb470431f6ba931457e313eb6ba4bc74af0a34dd23513dc01441fd557d97e",
+        "meta.guide.campaign": "3b25796e9259fc6f5f7b25ce77914a1ed03af6eb93fc5c869f5dd05b98189bf4+3b25796e9259fc6f5f7b25ce77914a1ed03af6eb93fc5c869f5dd05b98189bf4",
+        "meta.guide.conversion_locations": "bf7c5ec5af4268ed5717cd87931efdaf5608e7d00d8b8f189605044bde05bf88+bf7c5ec5af4268ed5717cd87931efdaf5608e7d00d8b8f189605044bde05bf88"
+      },
+      "grouping_version": "2026-12-08",
+      "prompt_version": "writer-shared-579f20b9065c",
+      "schema_version": "2",
+      "model": "claude-code:sonnet",
+      "verifier_model": "deepseek/deepseek-v4.1-flash",
+      "verifier_prompt_version": "verifier-v4",
+      "section_prompt_versions": {
+        "definition": "writer-definition-5bc7cc283105",
+        "kpis": "writer-kpis-fcfc751f8359",
+        "mechanism": "writer-mechanism-e4408a5399ab",
+        "relationships": "writer-relationships-ecfd6985fb41",
+        "setup": "writer-setup-3d1f6a765fad",
+        "sources": "writer-sources-0dd311f7372a",
+        "use_cases": "writer-use-cases-fcfc751f8359"
+      },
+      "related_feature_ids": []
+    },
+    "schema_version": 1,
+    "generated_at": "2026-12-15T03:30:25.995937Z",
+    "source_checked_at": "2026-11-30T06:08:29.620223Z",
+    "verified_at": "2026-12-15T03:30:25.995937Z"
+  }
+}

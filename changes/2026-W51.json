@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "week": "2026-W51",
+  "generated_at": "2026-12-14T06:33:01.938704+00:00",
+  "feed_cap": 20,
+  "events": [
+    {
+      "platform": "Google Ads",
+      "fact_id": "google.ads.location_assets.campaign-level-location-asset-control",
+      "name": "Campaign-level location asset control",
+      "change_kind": "capability_added",
+      "summary": "Campaign-level location asset control: first documented as live.",
+      "source_url": "https://support.google.com/google-ads/answer/2404182?hl=en",
+      "week": "2026-W51",
+      "first_observed": "2026-12-14"
+    },
+    {
+      "platform": "Google Ads",
+      "fact_id": "google.ads.location_assets.location-assets-on-youtube-ads",
+      "name": "Location assets on YouTube ads",
+      "change_kind": "capability_added",
+      "summary": "Location assets on YouTube ads: first documented as live.",
+      "source_url": "https://support.google.com/google-ads/answer/2404182?hl=en",
+      "week": "2026-W51",
+      "first_observed": "2026-12-14"
+    },
+    {
+      "platform": "Google Ads",
+      "fact_id": "google.ads.location_assets.location-assets-own-stores",
+      "name": "Location assets (own stores)",
+      "change_kind": "capability_added",
+      "summary": "Location assets (own stores): first documented as live.",
+      "source_url": "https://support.google.com/google-ads/answer/2404182?hl=en",
+      "week": "2026-W51",
+      "first_observed": "2026-12-14"
+    }
+  ],
+  "counts": {
+    "considered": 425,
+    "published": 3,
+    "noise": 238,
+    "bulk_run": 35,
+    "flip": 0,
+    "unstable": 0,
+    "unevidenced": 149,
+    "no_source": 0,
+    "over_cap": 0
+  }
+}

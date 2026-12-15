@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "week": "2026-W45",
+  "generated_at": "2026-12-14T06:33:01.938704+00:00",
+  "feed_cap": 20,
+  "events": [
+    {
+      "platform": "Google Ads",
+      "fact_id": "google.enhanced_conversions.leads.unified-enhanced-conversions-setting",
+      "name": "Unified enhanced conversions setting",
+      "change_kind": "deprecation_migration",
+      "summary": "Unified enhanced conversions setting: source now states \"Announced change combining enhanced conversions for web and leads into a single on/off setting, so advertisers no longer choose between implementation methods\".",
+      "source_url": "https://support.google.com/google-ads/answer/15713840?hl=en",
+      "week": "2026-W45",
+      "first_observed": "2026-09-20"
+    },
+    {
+      "platform": "Search",
+      "fact_id": "google.search.text_ads.display-url-with-path-fields",
+      "name": "Display URL with path fields",
+      "change_kind": "maturity_change",
+      "summary": "Display URL with path fields: maturity changed from deprecated to live.",
+      "source_url": "https://support.google.com/google-ads/answer/1704389?hl=en",
+      "week": "2026-W45",
+      "first_observed": "2026-09-20"
+    },
+    {
+      "platform": "Search",
+      "fact_id": "google.search.text_ads.text-ads",
+      "name": "Text ads",
+      "change_kind": "maturity_change",
+      "summary": "Text ads: maturity changed from deprecated to live.",
+      "source_url": "https://support.google.com/google-ads/answer/1704389?hl=en",
+      "week": "2026-W45",
+      "first_observed": "2026-09-20"
+    }
+  ],
+  "counts": {
+    "considered": 471,
+    "published": 3,
+    "noise": 257,
+    "bulk_run": 113,
+    "flip": 0,
+    "unstable": 0,
+    "unevidenced": 98,
+    "no_source": 0,
+    "over_cap": 0
+  }
+}

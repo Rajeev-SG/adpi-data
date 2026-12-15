@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "week": "2026-W46",
+  "generated_at": "2026-12-14T06:33:01.938704+00:00",
+  "feed_cap": 20,
+  "events": [
+    {
+      "platform": "Paid Media",
+      "fact_id": "pinterest.audience.customer_lists_api.audience-targeting-in-ad-groups",
+      "name": "Audience targeting in ad groups",
+      "change_kind": "capability_removed",
+      "summary": "Audience targeting in ad groups: no longer present in the source (was live).",
+      "source_url": "https://developers.pinterest.com/docs/work-with-targets-and-audiences/create-audiences/",
+      "week": "2026-W46",
+      "first_observed": "2026-09-20"
+    },
+    {
+      "platform": "Google Ads",
+      "fact_id": "google.enhanced_conversions.leads.setup_gtm.unified-enhanced-conversions-setting",
+      "name": "Unified enhanced conversions setting",
+      "change_kind": "maturity_change",
+      "summary": "Unified enhanced conversions setting: maturity changed from migrating to live.",
+      "source_url": "https://support.google.com/google-ads/answer/11347292?hl=en",
+      "week": "2026-W46",
+      "first_observed": "2026-09-20"
+    },
+    {
+      "platform": "Google Ads",
+      "fact_id": "google.enhanced_conversions.web.setup_gtm.unified-enhanced-conversions-setting",
+      "name": "Unified enhanced conversions setting",
+      "change_kind": "maturity_change",
+      "summary": "Unified enhanced conversions setting: maturity changed from migrating to live.",
+      "source_url": "https://support.google.com/google-ads/answer/13262500?hl=en",
+      "week": "2026-W46",
+      "first_observed": "2026-09-21"
+    }
+  ],
+  "counts": {
+    "considered": 906,
+    "published": 3,
+    "noise": 438,
+    "bulk_run": 259,
+    "flip": 0,
+    "unstable": 2,
+    "unevidenced": 204,
+    "no_source": 0,
+    "over_cap": 0
+  }
+}

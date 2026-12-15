@@ -1,0 +1,497 @@
+{
+  "schema_version": 1,
+  "release": "f9e83e1b7f6c43b4",
+  "guide": {
+    "feature_id": "meta.bid-cap",
+    "name": "Bid cap",
+    "vendor": "Meta",
+    "platform": "Paid Social",
+    "capability_ids": [
+      "meta.ads.campaign_bid_strategy.lowest-cost-with-bid-cap"
+    ],
+    "sections": [
+      {
+        "kind": "definition",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Bid cap sets the most you will bid in each auction while Meta still aims for as many results as your budget allows. The easy mistake: it caps your bid, not your average cost, so it does not promise a cost per result.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta also calls this manual maximum-cost bidding. In the Marketing API it is the bid strategy LOWEST_COST_WITH_BID_CAP.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "It is a control: it limits what you bid. It is different from Cost cap, which limits the average cost per optimisation event.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "mechanism",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Meta aims to get the most results for your budget based on each ad set's optimisation goal, while keeping your actual bid at or below the amount you specify.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "You must provide the bid cap in the bid amount field for each ad set. When you create a campaign and specify no bid strategy, this is the default.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "The strategy is set on the campaign when campaign budget optimisation is on. If it is off, set it on the ad set. Buying type must be Auction.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": [
+              "Buying type is AUCTION"
+            ]
+          },
+          {
+            "text": "Not every optimisation goal is available with every bid strategy.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "use_cases",
+        "summary": "",
+        "status": "inferred",
+        "claims": [
+          {
+            "text": "Use it when you know the most you can afford to pay per auction and want to stop Meta bidding above that, accepting that delivery may slow.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Do not rely on it when you need to spend your full budget or maximise volume regardless of cost. Meta's highest volume strategy is the documented option for that goal.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.guide.highest_volume",
+                "source_url": "https://www.facebook.com/business/help/721453268045071",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About highest volume bid strategy",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Do not rely on it to hit a target average cost per result. Meta documents Cost cap as the strategy that limits average cost per optimisation event.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Do not rely on it in a CBO campaign with more than 70 ad sets if you may need to change strategy later. You cannot edit the bid strategy or turn off CBO there.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": [
+              "CBO enabled",
+              "more than 70 ad sets"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "setup",
+        "summary": "Meta's developer reference documents the settings but not the Ads Manager menu path, so these steps cover the API-level settings only and stop there.",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Set the campaign buying type to Auction.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Decide whether campaign budget optimisation is on. If it is, set the bid strategy on the campaign. If not, set it on each ad set.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Choose the lowest cost with bid cap strategy (LOWEST_COST_WITH_BID_CAP).",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Enter your bid cap in the bid amount field of every ad set in the campaign.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Check that each ad set's optimisation goal is available for this strategy.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "If you switch an existing campaign from automatic to manual bidding, also supply adset_bid_amounts, mapping each child ad set ID to its bid amount.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "kpis",
+        "summary": "",
+        "status": "inferred",
+        "claims": [
+          {
+            "text": "Cost per result: if your cap sits below what the auction would otherwise charge, you limit the price paid per auction and can hold cost down. The trade-off is lower delivery and possible underspend if the cap is too tight.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Results volume: a cap set well above market prices constrains little, so volume may be similar to uncapped bidding. A cap set too low may reduce volume. Meta documents no uplift figures.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              },
+              {
+                "source_id": "meta.guide.highest_volume",
+                "source_url": "https://www.facebook.com/business/help/721453268045071",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About highest volume bid strategy",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Budget utilisation: because you control the bid rather than the spend, your budget may go unspent when competition rises. Watch spend against budget after launch.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "relationships",
+        "summary": "Google Manual CPC is the closest counterpart. TikTok Cost Cap is listed only as a related option.",
+        "status": "inferred",
+        "claims": []
+      },
+      {
+        "kind": "sources",
+        "summary": "Source checked: 2026-11-30.",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Meta for Developers — Ad Campaign bid strategies: https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta Business Help Centre — About highest volume bid strategy: https://www.facebook.com/business/help/721453268045071",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.highest_volume",
+                "source_url": "https://www.facebook.com/business/help/721453268045071",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About highest volume bid strategy",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "feature_id": "ga.manual-cpc",
+        "name": "Manual CPC",
+        "vendor": "Google Ads",
+        "kind": "partial_alternative",
+        "difference": "Manual CPC lets you set your own maximum cost-per-click, with a default bid for the ad group and optional separate bids for keywords or placements. Meta's bid cap limits the bid for the ad set's optimisation goal and is entered per ad set.",
+        "context": "Both let you set a maximum bid rather than leave bidding fully automatic. Google's version is click-based and set at ad group level; the two are not interchangeable for conversion goals.",
+        "evidence": [
+          {
+            "source_id": "google.search.manual_cpc",
+            "source_url": "https://support.google.com/google-ads/answer/2390250?hl=en",
+            "locator": null,
+            "source_site": "Google Ads Help",
+            "source_title": "Manual CPC bidding",
+            "raw_sha256": null,
+            "cleaned_sha256": null
+          }
+        ],
+        "status": "inferred"
+      },
+      {
+        "feature_id": "tt.cost-cap",
+        "name": "Cost Cap",
+        "vendor": "TikTok",
+        "kind": "related_not_equivalent",
+        "difference": "TikTok documents Cost Cap only as an available bidding strategy for Smart+ Traffic Campaigns and gives no mechanism there. Do not treat it as Meta's bid cap. Meta's Cost cap, not bid cap, is the strategy that limits average cost.",
+        "context": "Smart+ Traffic Campaigns only. Check TikTok's own definition before planning around it.",
+        "evidence": [
+          {
+            "source_id": "tiktok.smart_plus.traffic_campaigns",
+            "source_url": "https://ads.tiktok.com/resources/help/article/about-smart-plus-traffic-campaigns?lang=en",
+            "locator": null,
+            "source_site": "TikTok Ads Help Center",
+            "source_title": "About Smart+ Traffic Campaigns",
+            "raw_sha256": null,
+            "cleaned_sha256": null
+          }
+        ],
+        "status": "inferred"
+      }
+    ],
+    "dependencies": {
+      "source_versions": {
+        "meta.ads.campaign_bid_strategy": "086844b478183512732a022d8f5ea5b9260951695321240badb198d6bb830d17+086844b478183512732a022d8f5ea5b9260951695321240badb198d6bb830d17+086844b478183512732a022d8f5ea5b9260951695321240badb198d6bb830d17+086844b478183512732a022d8f5ea5b9260951695321240badb198d6bb830d17+086844b478183512732a022d8f5ea5b9260951695321240badb198d6bb830d17+086844b478183512732a022d8f5ea5b9260951695321240badb198d6bb830d17+086844b478183512732a022d8f5ea5b9260951695321240badb198d6bb830d17+086844b478183512732a022d8f5ea5b9260951695321240badb198d6bb830d17+086844b478183512732a022d8f5ea5b9260951695321240badb198d6bb830d17",
+        "meta.guide.highest_volume": "e8f36e294fc1815a5c0613d49aec917f2581870a42983dc2c53e3081c2d624bd+e8f36e294fc1815a5c0613d49aec917f2581870a42983dc2c53e3081c2d624bd"
+      },
+      "grouping_version": "2026-12-08",
+      "prompt_version": "writer-shared-579f20b9065c",
+      "schema_version": "2",
+      "model": "claude-code:sonnet",
+      "verifier_model": "deepseek/deepseek-v4.1-flash",
+      "verifier_prompt_version": "verifier-v4",
+      "section_prompt_versions": {
+        "definition": "writer-definition-5bc7cc283105",
+        "kpis": "writer-kpis-fcfc751f8359",
+        "mechanism": "writer-mechanism-e4408a5399ab",
+        "relationships": "writer-relationships-ecfd6985fb41",
+        "setup": "writer-setup-3d1f6a765fad",
+        "sources": "writer-sources-0dd311f7372a",
+        "use_cases": "writer-use-cases-fcfc751f8359"
+      },
+      "related_feature_ids": []
+    },
+    "schema_version": 1,
+    "generated_at": "2026-12-15T03:30:25.995937Z",
+    "source_checked_at": "2026-11-30T06:08:29.620223Z",
+    "verified_at": "2026-12-15T03:30:25.995937Z"
+  }
+}

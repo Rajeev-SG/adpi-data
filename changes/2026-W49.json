@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "week": "2026-W49",
+  "generated_at": "2026-12-14T06:33:01.938704+00:00",
+  "feed_cap": 20,
+  "events": [],
+  "counts": {
+    "considered": 720,
+    "published": 0,
+    "noise": 364,
+    "bulk_run": 137,
+    "flip": 0,
+    "unstable": 0,
+    "unevidenced": 219,
+    "no_source": 0,
+    "over_cap": 0
+  }
+}

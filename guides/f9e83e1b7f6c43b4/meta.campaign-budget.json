@@ -1,0 +1,437 @@
+{
+  "schema_version": 1,
+  "release": "f9e83e1b7f6c43b4",
+  "guide": {
+    "feature_id": "meta.campaign-budget",
+    "name": "Campaign budget sharing",
+    "vendor": "Meta",
+    "platform": "Paid Social",
+    "capability_ids": [
+      "meta.ads.campaign_bid_strategy.campaign-shared-budget"
+    ],
+    "sections": [
+      {
+        "kind": "definition",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "You set one budget on the campaign and Meta shifts it between ad sets as it sees the best opportunities. Ad sets will not spend equally, so judge results at campaign level, not ad set level.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.budget",
+                "source_url": "https://www.facebook.com/business/help/153514848493595",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Advantage campaign budget",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta now calls it Advantage+ campaign budget, also known as campaign budget or budget with Advantage+ on. It works best with at least two ad sets.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.budget",
+                "source_url": "https://www.facebook.com/business/help/153514848493595",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Advantage campaign budget",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "In the Marketing API, the campaign's daily or lifetime budget is shared by all ad sets under it. You set budget at campaign level or ad set level, not both.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "mechanism",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "This is an automatic allocation control. The central budget is distributed continuously in real time to the ad sets with the best opportunities, and less goes to weaker ones.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.budget",
+                "source_url": "https://www.facebook.com/business/help/153514848493595",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Advantage campaign budget",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "The budget can be a daily amount for each day the campaign runs, or a lifetime amount. With a lifetime budget you can run on a schedule, and optimisation still happens when ad sets have different start and end dates.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.budget",
+                "source_url": "https://www.facebook.com/business/help/153514848493595",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Advantage campaign budget",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "The campaign-level bid strategy applies when campaign budget is on. Otherwise the bid strategy is read at ad set level.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "use_cases",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Use it when your campaign has at least two ad sets and you want Meta to move spend towards the ad sets with the best opportunities, rather than fixing each ad set's share yourself.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.budget",
+                "source_url": "https://www.facebook.com/business/help/153514848493595",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Advantage campaign budget",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Do not rely on it when you need a guaranteed, equal or fixed spend per ad set. Meta may put most of the budget into one ad set, and ad set level results will mislead you.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.budget",
+                "source_url": "https://www.facebook.com/business/help/153514848493595",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Advantage campaign budget",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Be careful with very large campaigns. You can include up to 200 ad sets, but above 70 you are limited in what you can edit after publishing. You cannot edit the bid strategy or turn off campaign budget.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.budget_setup",
+                "source_url": "https://www.facebook.com/business/help/343242619559352",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Set up Advantage+ campaign budget",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              },
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "setup",
+        "summary": "Meta documents the campaign-creation steps up to choosing the bid strategy and schedule. The final ad set steps are only described in general terms, so this stops there.",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "During campaign creation, turn on the Advantage+ campaign budget toggle. Sales, leads and app promotion campaigns have it enabled by default.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.budget_setup",
+                "source_url": "https://www.facebook.com/business/help/343242619559352",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Set up Advantage+ campaign budget",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Choose whether the campaign budget is a daily budget or a lifetime budget.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.budget_setup",
+                "source_url": "https://www.facebook.com/business/help/343242619559352",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Set up Advantage+ campaign budget",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Set the budget amount.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.budget_setup",
+                "source_url": "https://www.facebook.com/business/help/343242619559352",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Set up Advantage+ campaign budget",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Choose a campaign bid strategy.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.budget_setup",
+                "source_url": "https://www.facebook.com/business/help/343242619559352",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Set up Advantage+ campaign budget",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "If you use a lifetime budget, optionally choose to run ads on a schedule. You set the specific schedule within each ad set.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.budget_setup",
+                "source_url": "https://www.facebook.com/business/help/343242619559352",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Set up Advantage+ campaign budget",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Click Next, then under Budget and schedule choose your start date and finalise your ad set settings. Meta gives no further detail here.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.budget_setup",
+                "source_url": "https://www.facebook.com/business/help/343242619559352",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Set up Advantage+ campaign budget",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Switching it on or off has a required two-hour minimum. If you need it off sooner, pause the campaign and create a new one with ad set budgets.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.budget_setup",
+                "source_url": "https://www.facebook.com/business/help/343242619559352",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Set up Advantage+ campaign budget",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "kpis",
+        "summary": "",
+        "status": "inferred",
+        "claims": [
+          {
+            "text": "Cost per result: if ad sets differ in efficiency, letting Meta move spend towards stronger ones may lower blended cost per result. The trade-off is less control, and weaker ad sets can be starved before they have a fair test. Meta states no uplift figure.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.guide.budget",
+                "source_url": "https://www.facebook.com/business/help/153514848493595",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Advantage campaign budget",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Spend distribution by ad set: expect uneven spend. Read campaign-level results, because ad set level comparisons are an attributed view of an allocation Meta chose, not a controlled test.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.guide.budget",
+                "source_url": "https://www.facebook.com/business/help/153514848493595",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Advantage campaign budget",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "relationships",
+        "summary": "No counterpart on another platform is documented for this feature, so no equivalences are claimed.",
+        "status": "not_documented",
+        "claims": []
+      },
+      {
+        "kind": "sources",
+        "summary": "Source checked: 2026-11-17.",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Meta Business Help Centre — About Advantage campaign budget: https://www.facebook.com/business/help/153514848493595",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.budget",
+                "source_url": "https://www.facebook.com/business/help/153514848493595",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Advantage campaign budget",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta Business Help Centre — Set up Advantage+ campaign budget: https://www.facebook.com/business/help/343242619559352",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.budget_setup",
+                "source_url": "https://www.facebook.com/business/help/343242619559352",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Set up Advantage+ campaign budget",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta for Developers — Ad Campaign bid strategies: https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.ads.campaign_bid_strategy",
+                "source_url": "https://developers.facebook.com/docs/graph-api/reference/adcampaigngroup/",
+                "locator": null,
+                "source_site": "Meta for Developers",
+                "source_title": "Ad Campaign bid strategies",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      }
+    ],
+    "relationships": [],
+    "dependencies": {
+      "source_versions": {
+        "meta.ads.campaign_bid_strategy": "f60bbb67ef1f60798b024f841eac77fef6dafa347cbc3c058499ff940c52d294+f60bbb67ef1f60798b024f841eac77fef6dafa347cbc3c058499ff940c52d294+f60bbb67ef1f60798b024f841eac77fef6dafa347cbc3c058499ff940c52d294+f60bbb67ef1f60798b024f841eac77fef6dafa347cbc3c058499ff940c52d294+f60bbb67ef1f60798b024f841eac77fef6dafa347cbc3c058499ff940c52d294",
+        "meta.guide.budget": "af1b081f6597130f63f7798ea36433f23a379687d80f4d9eb410b7941cb96d77+af1b081f6597130f63f7798ea36433f23a379687d80f4d9eb410b7941cb96d77",
+        "meta.guide.budget_practices": "687dc525ada70a75e40186744bb37f4e3242578978559fa490065503bab19d43+687dc525ada70a75e40186744bb37f4e3242578978559fa490065503bab19d43",
+        "meta.guide.budget_setup": "c5e472f9bc5978c865f464bf0977b07a6871f708e2be1a16f3b7a9f1258ed8bf+c5e472f9bc5978c865f464bf0977b07a6871f708e2be1a16f3b7a9f1258ed8bf"
+      },
+      "grouping_version": "2026-12-08",
+      "prompt_version": "writer-shared-579f20b9065c",
+      "schema_version": "2",
+      "model": "claude-code:sonnet",
+      "verifier_model": "deepseek/deepseek-v4.1-flash",
+      "verifier_prompt_version": "verifier-v4",
+      "section_prompt_versions": {
+        "definition": "writer-definition-5bc7cc283105",
+        "kpis": "writer-kpis-fcfc751f8359",
+        "mechanism": "writer-mechanism-e4408a5399ab",
+        "relationships": "writer-relationships-ecfd6985fb41",
+        "setup": "writer-setup-3d1f6a765fad",
+        "sources": "writer-sources-0dd311f7372a",
+        "use_cases": "writer-use-cases-fcfc751f8359"
+      },
+      "related_feature_ids": []
+    },
+    "schema_version": 1,
+    "generated_at": "2026-12-15T03:30:25.995937Z",
+    "source_checked_at": "2026-11-17T23:15:01.670975Z",
+    "verified_at": "2026-12-15T03:30:25.995937Z"
+  }
+}

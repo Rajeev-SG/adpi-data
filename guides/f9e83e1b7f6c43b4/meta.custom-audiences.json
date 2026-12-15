@@ -1,0 +1,617 @@
+{
+  "schema_version": 1,
+  "release": "f9e83e1b7f6c43b4",
+  "guide": {
+    "feature_id": "meta.custom-audiences",
+    "name": "Custom Audiences",
+    "vendor": "Meta",
+    "platform": "Paid Social",
+    "capability_ids": [
+      "meta.custom_audiences.custom-audiences"
+    ],
+    "sections": [
+      {
+        "kind": "definition",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Custom Audiences let you build target groups from your own data or from people's engagement with your business on Meta. Pick the source carefully, because it decides who is in the audience and how it refreshes.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.custom_audiences",
+                "source_url": "https://www.facebook.com/business/help/744354708981227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About custom audiences",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Sources include website activity, customer lists, app activity, offline events, catalogues, and engagement with video, Instagram, lead forms, events, Instant Experiences, Facebook Pages and shopping.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.website_audience",
+                "source_url": "https://www.facebook.com/business/help/1474662202748341",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a website custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "You can also create an exclusion-only audience, a type of customer list audience that can only be used to exclude people.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.custom_audiences",
+                "source_url": "https://www.facebook.com/business/help/744354708981227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About custom audiences",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "mechanism",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "A customer list is hashed before Meta uses it to match your customers to profiles. Hashing turns identifiers into randomised code that cannot be reversed.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.customer_list",
+                "source_url": "https://www.facebook.com/business/help/170456843145568",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a customer list custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "A website audience is built from your pixel events or visited pages, and it starts populating from the moment you create it. It does not backfill past visitors.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.website_audience",
+                "source_url": "https://www.facebook.com/business/help/1474662202748341",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a website custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Engagement audiences refresh continuously. People drop out after your retention period unless they engage again, and new engagers are added.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.engagement_audience",
+                "source_url": "https://www.facebook.com/business/help/1099865760056389",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a video engagement custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "A video audience built from a video reused from a post counts only the views tied to that reuse. The audience can be much smaller than your reported campaign views.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.engagement_audience",
+                "source_url": "https://www.facebook.com/business/help/1099865760056389",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a video engagement custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "use_cases",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Use it when you want to retarget known visitors, customers or engaged viewers, run new-customer campaigns, or seed a lookalike audience from people who already engage with you.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.custom_audiences",
+                "source_url": "https://www.facebook.com/business/help/744354708981227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About custom audiences",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Use it when you need to exclude existing customers from acquisition ads. An exclusion-only customer list audience exists for this.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.custom_audiences",
+                "source_url": "https://www.facebook.com/business/help/744354708981227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About custom audiences",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Do not rely on it when you need history from before setup. Website audiences do not backfill.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.website_audience",
+                "source_url": "https://www.facebook.com/business/help/1474662202748341",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a website custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Do not rely on it when the audience includes people under 18 or covers the European region. Meta limits audience options for under-18s, and its European privacy changes may affect campaigns.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.customer_list",
+                "source_url": "https://www.facebook.com/business/help/170456843145568",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a customer list custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Do not rely on audiences tied to a deleted Facebook Page. You cannot create new ad sets with them, and their lookalikes are affected.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.engagement_audience",
+                "source_url": "https://www.facebook.com/business/help/1099865760056389",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a video engagement custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "An ad account can hold up to 500 custom audiences, so retire unused ones.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.custom_audiences",
+                "source_url": "https://www.facebook.com/business/help/744354708981227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About custom audiences",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "setup",
+        "summary": "These steps cover a website custom audience in Ads Manager on desktop. Customer list and video engagement paths differ after the source choice, and Meta documents them separately.",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Open Audiences in Ads Manager.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.website_audience",
+                "source_url": "https://www.facebook.com/business/help/1474662202748341",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a website custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Select Create audience, then Custom audience. If you have never made an audience, select Create a custom audience.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.website_audience",
+                "source_url": "https://www.facebook.com/business/help/1474662202748341",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a website custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Select Website, then Next.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.website_audience",
+                "source_url": "https://www.facebook.com/business/help/1474662202748341",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a website custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Choose whether to include people who meet Any or All of your criteria.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.website_audience",
+                "source_url": "https://www.facebook.com/business/help/1474662202748341",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a website custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Choose your Source from your pixels.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.website_audience",
+                "source_url": "https://www.facebook.com/business/help/1474662202748341",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a website custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Choose Events, for example People who visited specific web pages. Paste parameters or type URLs, using the minimum text that identifies the page.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.website_audience",
+                "source_url": "https://www.facebook.com/business/help/1474662202748341",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a website custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Set Audience retention in days.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.website_audience",
+                "source_url": "https://www.facebook.com/business/help/1474662202748341",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a website custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Optionally use Include more people or Exclude people, up to five rules per audience.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.website_audience",
+                "source_url": "https://www.facebook.com/business/help/1474662202748341",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a website custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Enter an Audience name, optionally add a label and description, then click Create audience.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.website_audience",
+                "source_url": "https://www.facebook.com/business/help/1474662202748341",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a website custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "kpis",
+        "summary": "",
+        "status": "inferred",
+        "claims": [
+          {
+            "text": "Cost per acquisition: retargeting warm visitors or customer-list matches may lower it, because you spend on people who already know you. The trade-off is a small pool, which can saturate and raise frequency. Meta states no uplift figures.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.custom_audiences",
+                "source_url": "https://www.facebook.com/business/help/744354708981227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About custom audiences",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Wasted spend on existing buyers: excluding a customer-list or exclusion-only audience may cut it, if your list is current and matches well. The cost is upkeep of the list and possibly missed repeat purchasers.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.custom_audiences",
+                "source_url": "https://www.facebook.com/business/help/744354708981227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About custom audiences",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "New-customer reach: using a custom audience as a lookalike seed may widen prospecting. The result depends on seed quality, and attributed results are not proof of incremental sales.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.custom_audiences",
+                "source_url": "https://www.facebook.com/business/help/744354708981227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About custom audiences",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "relationships",
+        "summary": "One counterpart per platform is listed; each is matched on its own documented sources.",
+        "status": "documented",
+        "claims": []
+      },
+      {
+        "kind": "sources",
+        "summary": "Source checked: 2026-11-30.",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Meta Business Help Centre — About custom audiences: https://www.facebook.com/business/help/744354708981227",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.custom_audiences",
+                "source_url": "https://www.facebook.com/business/help/744354708981227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About custom audiences",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta Business Help Centre — Create a website custom audience: https://www.facebook.com/business/help/1474662202748341",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.website_audience",
+                "source_url": "https://www.facebook.com/business/help/1474662202748341",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a website custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta Business Help Centre — Create a customer list custom audience: https://www.facebook.com/business/help/170456843145568",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.customer_list",
+                "source_url": "https://www.facebook.com/business/help/170456843145568",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a customer list custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta Business Help Centre — Create a video engagement custom audience: https://www.facebook.com/business/help/1099865760056389",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.engagement_audience",
+                "source_url": "https://www.facebook.com/business/help/1099865760056389",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a video engagement custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "feature_id": "tt.custom-audiences",
+        "name": "Custom Audiences",
+        "vendor": "TikTok",
+        "kind": "equivalent_for_use",
+        "difference": "TikTok builds audiences from a file upload, website or app activity, TikTok engagement or an audience activation partner. TikTok documents no account-level cap here, unlike Meta's 500.",
+        "context": "Retargeting, excluding recent customers and seeding lookalikes work on both platforms.",
+        "evidence": [
+          {
+            "source_id": "tiktok.custom_audiences",
+            "source_url": "https://ads.tiktok.com/help/article/custom-audiences?lang=en",
+            "locator": null,
+            "source_site": "TikTok Ads Help Center",
+            "source_title": "About Custom Audiences",
+            "raw_sha256": null,
+            "cleaned_sha256": null
+          }
+        ],
+        "status": "documented"
+      },
+      {
+        "feature_id": "ga.custom-segments",
+        "name": "Custom segments",
+        "vendor": "Google Ads",
+        "kind": "related_not_equivalent",
+        "difference": "Google custom segments are defined from keywords, URLs and apps to reach people likely interested. They are not built from your own customer lists or site visitors.",
+        "context": "Use them for interest-based prospecting, not for retargeting known users.",
+        "evidence": [
+          {
+            "source_id": "google.ads.audience_segments",
+            "source_url": "https://support.google.com/google-ads/answer/2497941?hl=en",
+            "locator": null,
+            "source_site": "Google Ads Help",
+            "source_title": "About audience segments",
+            "raw_sha256": null,
+            "cleaned_sha256": null
+          }
+        ],
+        "status": "documented"
+      },
+      {
+        "feature_id": "pin.website-visitor-audiences",
+        "name": "Website visitor audiences",
+        "vendor": "Pinterest",
+        "kind": "partial_alternative",
+        "difference": "Pinterest covers only site visitors, from event tags or pages visited with a lookback window. Meta's feature also covers customer lists, app activity and Meta engagement. Pinterest audience size updates within 24 hours.",
+        "context": "Comparable to Meta's website source for retargeting.",
+        "evidence": [
+          {
+            "source_id": "pinterest.audience.targeting_setup",
+            "source_url": "https://help.pinterest.com/en/business/article/audience-targeting",
+            "locator": null,
+            "source_site": "Pinterest Help Centre",
+            "source_title": "Set up audience targeting",
+            "raw_sha256": null,
+            "cleaned_sha256": null
+          }
+        ],
+        "status": "documented"
+      }
+    ],
+    "dependencies": {
+      "source_versions": {
+        "meta.custom_audiences": "97bfe56148f6d3fc19f61c5e8631f2f61a75bf657de0c361b732bb1687ffca5e+97bfe56148f6d3fc19f61c5e8631f2f61a75bf657de0c361b732bb1687ffca5e+97bfe56148f6d3fc19f61c5e8631f2f61a75bf657de0c361b732bb1687ffca5e+97bfe56148f6d3fc19f61c5e8631f2f61a75bf657de0c361b732bb1687ffca5e",
+        "meta.guide.customer_list": "ea11a092c67a8431bbfb65ae90fc9ea07323eedb3f75c70ae4078fc760156708+ea11a092c67a8431bbfb65ae90fc9ea07323eedb3f75c70ae4078fc760156708",
+        "meta.guide.engagement_audience": "608f401470321dc41418c6ca25fedb8431e1589e920f59eb684904d994836e0f+608f401470321dc41418c6ca25fedb8431e1589e920f59eb684904d994836e0f",
+        "meta.guide.website_audience": "bf609a7531c02dfc45746b1aa6e08e8707480c39654f7e899dcb23ba81df8e52+bf609a7531c02dfc45746b1aa6e08e8707480c39654f7e899dcb23ba81df8e52"
+      },
+      "grouping_version": "2026-12-08",
+      "prompt_version": "writer-shared-579f20b9065c",
+      "schema_version": "2",
+      "model": "claude-code:sonnet",
+      "verifier_model": "deepseek/deepseek-v4.1-flash",
+      "verifier_prompt_version": "verifier-v4",
+      "section_prompt_versions": {
+        "definition": "writer-definition-5bc7cc283105",
+        "kpis": "writer-kpis-fcfc751f8359",
+        "mechanism": "writer-mechanism-e4408a5399ab",
+        "relationships": "writer-relationships-ecfd6985fb41",
+        "setup": "writer-setup-3d1f6a765fad",
+        "sources": "writer-sources-0dd311f7372a",
+        "use_cases": "writer-use-cases-fcfc751f8359"
+      },
+      "related_feature_ids": []
+    },
+    "schema_version": 1,
+    "generated_at": "2026-12-15T03:30:25.995937Z",
+    "source_checked_at": "2026-11-30T06:08:29.620223Z",
+    "verified_at": "2026-12-15T03:30:25.995937Z"
+  }
+}

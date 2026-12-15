@@ -1,0 +1,429 @@
+{
+  "schema_version": 1,
+  "release": "f9e83e1b7f6c43b4",
+  "guide": {
+    "feature_id": "meta.inventory-filter-for-audience-network",
+    "name": "Inventory filter for Audience Network",
+    "vendor": "Meta",
+    "platform": "Paid Social",
+    "capability_ids": [
+      "meta.brand_safety.inventory_filter.inventory-filter-for-audience-network"
+    ],
+    "sections": [
+      {
+        "kind": "definition",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "It lets you set how sensitive the content your ads sit next to can be. On Audience Network it works by excluding apps, not videos or Feed content, and it is not a publisher block list.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.brand_safety.inventory_filter",
+                "source_url": "https://www.facebook.com/business/help/3001448133206080",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About inventory filter",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "The same filter also covers Feed ads and in-content ads. This guide covers only the Audience Network behaviour.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.brand_safety.inventory_filter",
+                "source_url": "https://www.facebook.com/business/help/3001448133206080",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About inventory filter",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "It is a control that restricts where your ads can deliver. It does not guarantee that every app matches your brand standards.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.brand_safety.inventory_filter",
+                "source_url": "https://www.facebook.com/business/help/3001448133206080",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About inventory filter",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "mechanism",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "You choose one of three filter settings: Limited, Moderate or Expanded. Expanded is the default.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.brand_safety.inventory_filter",
+                "source_url": "https://www.facebook.com/business/help/3001448133206080",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About inventory filter",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Content that breaks Meta's Community Standards, such as full nudity, excessive violence, terrorist acts or fact-checked misinformation, is excluded by default whatever setting you pick.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.brand_safety.inventory_filter",
+                "source_url": "https://www.facebook.com/business/help/3001448133206080",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About inventory filter",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "The filter governs the type of content your ad appears in or next to. It does not block publishers. For that, use publisher or content block lists.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.brand_safety.inventory_filter",
+                "source_url": "https://www.facebook.com/business/help/3001448133206080",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About inventory filter",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Availability is gradual. If you cannot see the option, ask your Meta account representative for access.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.brand_safety.inventory_filter",
+                "source_url": "https://www.facebook.com/business/help/3001448133206080",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About inventory filter",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "use_cases",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Use it when your brand needs a stricter or looser band of app inventory on Audience Network and you want that set per ad set, not account-wide.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.inventory_filter",
+                "source_url": "https://www.facebook.com/business/help/252190302162738",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Use inventory filter in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              },
+              {
+                "source_id": "meta.guide.reels_suitability",
+                "source_url": "https://www.facebook.com/business/help/401717758239899",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Feed and in-content brand safety and suitability controls",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Do not rely on it when you need to exclude named publishers or specific content. Meta says the filter does not block publishers and offers no guarantee that all content or publishers match your standards. Use block lists as well.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.brand_safety.inventory_filter",
+                "source_url": "https://www.facebook.com/business/help/3001448133206080",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About inventory filter",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "setup",
+        "summary": "Meta documents the Ads Manager path at ad-set level. The value to pick after clicking Edit is not described in the documented steps.",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "In Ads Manager, create an ad, or edit an existing ad set.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.inventory_filter",
+                "source_url": "https://www.facebook.com/business/help/252190302162738",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Use inventory filter in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "In the ad set, click Show more options below the Placements section.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.inventory_filter",
+                "source_url": "https://www.facebook.com/business/help/252190302162738",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Use inventory filter in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Find Inventory filter and click Edit.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.inventory_filter",
+                "source_url": "https://www.facebook.com/business/help/252190302162738",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Use inventory filter in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Choose your setting, then complete your ad as usual.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.inventory_filter",
+                "source_url": "https://www.facebook.com/business/help/252190302162738",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Use inventory filter in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "kpis",
+        "summary": "",
+        "status": "inferred",
+        "claims": [
+          {
+            "text": "Brand-suitability incidents or complaints: a tighter setting may cut the share of impressions on apps you consider unsuitable. The trade-off is a smaller eligible inventory pool, with no guarantee against every unsuitable placement.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.brand_safety.inventory_filter",
+                "source_url": "https://www.facebook.com/business/help/3001448133206080",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About inventory filter",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "CPM, CPA and reach: if a tighter filter removes cheaper app inventory, costs per result may rise and scale may fall. Compare ad sets with different settings, and treat attributed results as indicative, not as proof of incremental effect.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.brand_safety.inventory_filter",
+                "source_url": "https://www.facebook.com/business/help/3001448133206080",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About inventory filter",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "relationships",
+        "summary": "",
+        "status": "documented",
+        "claims": []
+      },
+      {
+        "kind": "sources",
+        "summary": "Source checked: 2026-11-30.",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Meta Business Help Centre — About inventory filter: https://www.facebook.com/business/help/3001448133206080",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.brand_safety.inventory_filter",
+                "source_url": "https://www.facebook.com/business/help/3001448133206080",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About inventory filter",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta Business Help Centre — Use inventory filter in Meta Ads Manager: https://www.facebook.com/business/help/252190302162738",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.inventory_filter",
+                "source_url": "https://www.facebook.com/business/help/252190302162738",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Use inventory filter in Meta Ads Manager",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta Business Help Centre — About Feed and in-content brand safety and suitability controls: https://www.facebook.com/business/help/401717758239899",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.reels_suitability",
+                "source_url": "https://www.facebook.com/business/help/401717758239899",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Feed and in-content brand safety and suitability controls",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "feature_id": "ga.content-suitability-in-performance-max",
+        "name": "Content suitability in Performance Max",
+        "vendor": "Google Ads",
+        "kind": "partial_alternative",
+        "difference": "Google sets Maximum, Moderate or Limited inventory types across YouTube, Display Network and Google Video Partners, and channel exclusions cannot be applied at ad group or campaign level. Meta's filter is set per ad set and excludes apps on Audience Network.",
+        "context": "Both tune how sensitive the inventory can be, but the levels, surfaces and where you set them differ.",
+        "evidence": [
+          {
+            "source_id": "google.pmax.brand_suitability",
+            "source_url": "https://support.google.com/google-ads/answer/13607727?hl=en",
+            "locator": null,
+            "source_site": "Google Ads Help",
+            "source_title": "How to use brand suitability features in Performance Max",
+            "raw_sha256": null,
+            "cleaned_sha256": null
+          }
+        ],
+        "status": "documented"
+      },
+      {
+        "feature_id": "pin.inventory-filters",
+        "name": "Brand safety inventory filters",
+        "vendor": "Pinterest",
+        "kind": "related_not_equivalent",
+        "difference": "Pinterest describes campaign-settings controls over what content appears near ads, plus exposure-level visibility. It publishes no Audience Network-style app exclusion or the three named levels.",
+        "context": "Same goal of brand suitability, but not interchangeable settings.",
+        "evidence": [
+          {
+            "source_id": "pinterest.brand_safety.advertiser_controls",
+            "source_url": "https://business.pinterest.com/en-gb/brand-safety/",
+            "locator": null,
+            "source_site": "Pinterest Business Help",
+            "source_title": "Brand safety on Pinterest",
+            "raw_sha256": null,
+            "cleaned_sha256": null
+          }
+        ],
+        "status": "documented"
+      }
+    ],
+    "dependencies": {
+      "source_versions": {
+        "meta.brand_safety.inventory_filter": "a3d843378edd44e971d7a42268ee1b8a781e46bfa22624a42ad58dd24aeee640+a3d843378edd44e971d7a42268ee1b8a781e46bfa22624a42ad58dd24aeee640+a3d843378edd44e971d7a42268ee1b8a781e46bfa22624a42ad58dd24aeee640+a3d843378edd44e971d7a42268ee1b8a781e46bfa22624a42ad58dd24aeee640",
+        "meta.guide.inventory_filter": "c881ed5905fc59e8c737eca58c3767d151716e7d7a0259ae646ea4cf39b7b370+c881ed5905fc59e8c737eca58c3767d151716e7d7a0259ae646ea4cf39b7b370",
+        "meta.guide.reels_suitability": "540eedcccb38f7f88937dc21fc2f8b887e2fd69479faed185a14fb61508851ae+540eedcccb38f7f88937dc21fc2f8b887e2fd69479faed185a14fb61508851ae"
+      },
+      "grouping_version": "2026-12-08",
+      "prompt_version": "writer-shared-579f20b9065c",
+      "schema_version": "2",
+      "model": "claude-code:sonnet",
+      "verifier_model": "deepseek/deepseek-v4.1-flash",
+      "verifier_prompt_version": "verifier-v4",
+      "section_prompt_versions": {
+        "definition": "writer-definition-5bc7cc283105",
+        "kpis": "writer-kpis-fcfc751f8359",
+        "mechanism": "writer-mechanism-e4408a5399ab",
+        "relationships": "writer-relationships-ecfd6985fb41",
+        "setup": "writer-setup-3d1f6a765fad",
+        "sources": "writer-sources-0dd311f7372a",
+        "use_cases": "writer-use-cases-fcfc751f8359"
+      },
+      "related_feature_ids": []
+    },
+    "schema_version": 1,
+    "generated_at": "2026-12-15T03:30:25.995937Z",
+    "source_checked_at": "2026-11-30T06:08:29.620223Z",
+    "verified_at": "2026-12-15T03:30:25.995937Z"
+  }
+}

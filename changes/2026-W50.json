@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "week": "2026-W50",
+  "generated_at": "2026-12-14T06:33:01.938704+00:00",
+  "feed_cap": 20,
+  "events": [
+    {
+      "platform": "Google Ads",
+      "fact_id": "google.ads.location_assets.location-asset-removal",
+      "name": "Location asset removal",
+      "change_kind": "deprecation_migration",
+      "summary": "Location asset removal: source now states \"Advertisers can turn location assets off at campaign or ad group level ('No location asset') or remove all locations account-wide; after removal, business locat\".",
+      "source_url": "https://support.google.com/google-ads/answer/2404182?hl=en",
+      "week": "2026-W50",
+      "first_observed": "2026-11-23"
+    },
+    {
+      "platform": "Paid Social",
+      "fact_id": "meta.brand_safety.inventory_filter.inventory-filter-for-audience-network",
+      "name": "Inventory filter for Audience Network",
+      "change_kind": "maturity_change",
+      "summary": "Inventory filter for Audience Network: maturity changed from migrating to beta.",
+      "source_url": "https://www.facebook.com/business/help/3001448133206080",
+      "week": "2026-W50",
+      "first_observed": "2026-10-12"
+    },
+    {
+      "platform": "Paid Social",
+      "fact_id": "pinterest.brand_safety.advertiser_controls.inventory-filters",
+      "name": "Inventory filters",
+      "change_kind": "capability_added",
+      "summary": "Inventory filters: first documented as live.",
+      "source_url": "https://business.pinterest.com/en-gb/brand-safety/",
+      "week": "2026-W50",
+      "first_observed": "2026-12-08"
+    },
+    {
+      "platform": "Paid Media",
+      "fact_id": "pinterest.formats.lead_ads.lead-conversion-event",
+      "name": "Lead conversion event",
+      "change_kind": "capability_added",
+      "summary": "Lead conversion event: first documented as allowlist.",
+      "source_url": "https://help.pinterest.com/en-gb/business/article/lead-ads",
+      "week": "2026-W50",
+      "first_observed": "2026-12-08"
+    },
+    {
+      "platform": "Paid Media",
+      "fact_id": "pinterest.formats.lead_ads.leads-campaign",
+      "name": "Leads campaign",
+      "change_kind": "capability_added",
+      "summary": "Leads campaign: first documented as allowlist.",
+      "source_url": "https://help.pinterest.com/en-gb/business/article/lead-ads",
+      "week": "2026-W50",
+      "first_observed": "2026-12-08"
+    },
+    {
+      "platform": "Paid Media",
+      "fact_id": "pinterest.measurement.conversions_best_practices.conversion-access-token-generation",
+      "name": "Conversion access token generation",
+      "change_kind": "capability_added",
+      "summary": "Conversion access token generation: first documented as live.",
+      "source_url": "https://developers.pinterest.com/docs/conversions/best/",
+      "week": "2026-W50",
+      "first_observed": "2026-12-08"
+    },
+    {
+      "platform": "Paid Media",
+      "fact_id": "pinterest.measurement.conversions_best_practices.conversions-api-event-sending",
+      "name": "Conversions API event sending",
+      "change_kind": "capability_added",
+      "summary": "Conversions API event sending: first documented as live.",
+      "source_url": "https://developers.pinterest.com/docs/conversions/best/",
+      "week": "2026-W50",
+      "first_observed": "2026-12-08"
+    },
+    {
+      "platform": "Paid Media",
+      "fact_id": "pinterest.measurement.conversions_best_practices.hashed-customer-data-matching",
+      "name": "Hashed customer data matching",
+      "change_kind": "capability_added",
+      "summary": "Hashed customer data matching: first documented as live.",
+      "source_url": "https://developers.pinterest.com/docs/conversions/best/",
+      "week": "2026-W50",
+      "first_observed": "2026-12-08"
+    },
+    {
+      "platform": "Paid Media",
+      "fact_id": "pinterest.measurement.conversions_best_practices.integration-partner-event-sending",
+      "name": "Integration partner event sending",
+      "change_kind": "capability_added",
+      "summary": "Integration partner event sending: first documented as live.",
+      "source_url": "https://developers.pinterest.com/docs/conversions/best/",
+      "week": "2026-W50",
+      "first_observed": "2026-12-08"
+    },
+    {
+      "platform": "Amazon Ads",
+      "fact_id": "amazon.ads.sponsored_products.alongside-shopping-results-placement",
+      "name": "Alongside shopping results placement",
+      "change_kind": "capability_added",
+      "summary": "Alongside shopping results placement: first documented as live.",
+      "source_url": "https://advertising.amazon.com/solutions/products/sponsored-products",
+      "week": "2026-W50",
+      "first_observed": "2026-12-10"
+    },
+    {
+      "platform": "Amazon Ads",
+      "fact_id": "amazon.ads.sponsored_products.amazon-mobile-app-placement",
+      "name": "Amazon mobile app placement",
+      "change_kind": "capability_added",
+      "summary": "Amazon mobile app placement: first documented as live.",
+      "source_url": "https://advertising.amazon.com/solutions/products/sponsored-products",
+      "week": "2026-W50",
+      "first_observed": "2026-12-10"
+    },
+    {
+      "platform": "Amazon Ads",
+      "fact_id": "amazon.ads.sponsored_products.cost-per-click-cpc-bidding",
+      "name": "Cost-per-click (CPC) bidding",
+      "change_kind": "capability_added",
+      "summary": "Cost-per-click (CPC) bidding: first documented as live.",
+      "source_url": "https://advertising.amazon.com/solutions/products/sponsored-products",
+      "week": "2026-W50",
+      "first_observed": "2026-12-10"
+    },
+    {
+      "platform": "Amazon Ads",
+      "fact_id": "amazon.ads.sponsored_products.image-ad-format",
+      "name": "Image ad format",
+      "change_kind": "capability_added",
+      "summary": "Image ad format: first documented as live.",
+      "source_url": "https://advertising.amazon.com/solutions/products/sponsored-products",
+      "week": "2026-W50",
+      "first_observed": "2026-12-10"
+    },
+    {
+      "platform": "Amazon Ads",
+      "fact_id": "amazon.ads.sponsored_products.in-stock-serving-requirement",
+      "name": "In-stock serving requirement",
+      "change_kind": "capability_added",
+      "summary": "In-stock serving requirement: first documented as live.",
+      "source_url": "https://advertising.amazon.com/solutions/products/sponsored-products",
+      "week": "2026-W50",
+      "first_observed": "2026-12-10"
+    },
+    {
+      "platform": "Amazon Ads",
+      "fact_id": "amazon.ads.sponsored_products.placement-performance-reports",
+      "name": "Placement performance reports",
+      "change_kind": "capability_added",
+      "summary": "Placement performance reports: first documented as live.",
+      "source_url": "https://advertising.amazon.com/solutions/products/sponsored-products",
+      "week": "2026-W50",
+      "first_observed": "2026-12-10"
+    },
+    {
+      "platform": "Amazon Ads",
+      "fact_id": "amazon.ads.sponsored_products.product-page-placement",
+      "name": "Product page placement",
+      "change_kind": "capability_added",
+      "summary": "Product page placement: first documented as live.",
+      "source_url": "https://advertising.amazon.com/solutions/products/sponsored-products",
+      "week": "2026-W50",
+      "first_observed": "2026-12-10"
+    },
+    {
+      "platform": "Amazon Ads",
+      "fact_id": "amazon.ads.sponsored_products.top-of-shopping-results-placement",
+      "name": "Top of shopping results placement",
+      "change_kind": "capability_added",
+      "summary": "Top of shopping results placement: first documented as live.",
+      "source_url": "https://advertising.amazon.com/solutions/products/sponsored-products",
+      "week": "2026-W50",
+      "first_observed": "2026-12-10"
+    },
+    {
+      "platform": "Amazon Ads",
+      "fact_id": "amazon.ads.sponsored_products.within-shopping-results-placement",
+      "name": "Within shopping results placement",
+      "change_kind": "capability_added",
+      "summary": "Within shopping results placement: first documented as live.",
+      "source_url": "https://advertising.amazon.com/solutions/products/sponsored-products",
+      "week": "2026-W50",
+      "first_observed": "2026-12-10"
+    },
+    {
+      "platform": "Google Ads",
+      "fact_id": "google.ads.location_assets.location-asset-phone-verification",
+      "name": "Location asset phone verification",
+      "change_kind": "capability_added",
+      "summary": "Location asset phone verification: first documented as live.",
+      "source_url": "https://support.google.com/google-ads/answer/2404182?hl=en",
+      "week": "2026-W50",
+      "first_observed": "2026-12-10"
+    },
+    {
+      "platform": "Google Ads",
+      "fact_id": "google.customer_match.match_rates.cross-surface-audience-list-combination",
+      "name": "Cross-surface audience list combination",
+      "change_kind": "capability_added",
+      "summary": "Cross-surface audience list combination: first documented as live.",
+      "source_url": "https://support.google.com/google-ads/answer/10534785?hl=en",
+      "week": "2026-W50",
+      "first_observed": "2026-12-10"
+    }
+  ],
+  "counts": {
+    "considered": 1142,
+    "published": 20,
+    "noise": 529,
+    "bulk_run": 344,
+    "flip": 0,
+    "unstable": 0,
+    "unevidenced": 244,
+    "no_source": 0,
+    "over_cap": 5
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "week": "2026-W47",
+  "generated_at": "2026-12-14T06:33:01.938704+00:00",
+  "feed_cap": 20,
+  "events": [
+    {
+      "platform": "Paid Media",
+      "fact_id": "pinterest.audience.customer_lists_api.seed-audience-creation",
+      "name": "Seed audience creation",
+      "change_kind": "capability_removed",
+      "summary": "Seed audience creation: no longer present in the source (was live).",
+      "source_url": "https://developers.pinterest.com/docs/work-with-targets-and-audiences/create-audiences/",
+      "week": "2026-W47",
+      "first_observed": "2026-09-20"
+    },
+    {
+      "platform": "Advantage+",
+      "fact_id": "meta.advantage.plus_audience.facebook-content-monetisation-programme",
+      "name": "Facebook content monetisation programme",
+      "change_kind": "maturity_change",
+      "summary": "Facebook content monetisation programme: maturity changed from live to allowlist.",
+      "source_url": "https://www.facebook.com/business/help/1049081556813520",
+      "week": "2026-W47",
+      "first_observed": "2026-09-20"
+    },
+    {
+      "platform": "Advantage+",
+      "fact_id": "meta.advantage.plus_audience.ownership-claim-payout-withholding",
+      "name": "Ownership claim payout withholding",
+      "change_kind": "maturity_change",
+      "summary": "Ownership claim payout withholding: maturity changed from allowlist to live.",
+      "source_url": "https://www.facebook.com/business/help/1049081556813520",
+      "week": "2026-W47",
+      "first_observed": "2026-10-12"
+    },
+    {
+      "platform": "Advantage+",
+      "fact_id": "meta.advantage.plus_audience.qualified-views-earnings-basis",
+      "name": "Qualified views earnings basis",
+      "change_kind": "maturity_change",
+      "summary": "Qualified views earnings basis: maturity changed from allowlist to live.",
+      "source_url": "https://www.facebook.com/business/help/1049081556813520",
+      "week": "2026-W47",
+      "first_observed": "2026-10-12"
+    }
+  ],
+  "counts": {
+    "considered": 589,
+    "published": 4,
+    "noise": 264,
+    "bulk_run": 88,
+    "flip": 0,
+    "unstable": 0,
+    "unevidenced": 233,
+    "no_source": 0,
+    "over_cap": 0
+  }
+}

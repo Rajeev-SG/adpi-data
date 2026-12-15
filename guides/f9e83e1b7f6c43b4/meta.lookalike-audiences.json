@@ -1,0 +1,492 @@
+{
+  "schema_version": 1,
+  "release": "f9e83e1b7f6c43b4",
+  "guide": {
+    "feature_id": "meta.lookalike-audiences",
+    "name": "Lookalike Audiences",
+    "vendor": "Meta",
+    "platform": "Paid Social",
+    "capability_ids": [
+      "meta.lookalike_audiences.lookalike-audiences",
+      "meta.lookalike_audiences.lookalike-audience-percentage-range"
+    ],
+    "sections": [
+      {
+        "kind": "definition",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "A lookalike audience lets your ads reach new people who resemble your existing customers. It steers who Meta looks for from a source audience you choose, and it is unavailable or limited for housing, employment and financial ads, so check eligibility before you plan around it.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.lookalike_audiences",
+                "source_url": "https://www.facebook.com/business/help/164749007013531",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Lookalike Audiences",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              },
+              {
+                "source_id": "meta.guide.special_categories",
+                "source_url": "https://www.facebook.com/business/help/298000447747885",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Choose a Special Ad Category",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "It is an audience you attach to an ad set. If you select several lookalike audiences in one ad set, the ads target people in any of them.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.lookalike",
+                "source_url": "https://www.facebook.com/business/help/465262276878947",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a Lookalike Audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "mechanism",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Meta's system uses information such as demographics, interests and behaviours from your source audience to find new people who share similar qualities.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.lookalike_audiences",
+                "source_url": "https://www.facebook.com/business/help/164749007013531",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Lookalike Audiences",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "You choose a percentage range when you create the audience. Smaller percentages match your source more closely; larger percentages give a bigger, broader audience.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.lookalike_audiences",
+                "source_url": "https://www.facebook.com/business/help/164749007013531",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Lookalike Audiences",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "You no longer pick a location when creating a lookalike. Meta uses the ad set's location settings, so the estimated audience size appears only once the lookalike is used in an ad set. Existing lookalikes are unaffected.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.lookalike",
+                "source_url": "https://www.facebook.com/business/help/465262276878947",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a Lookalike Audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Source quality matters: an audience built from your best customers may perform better, depending on your goals, than one containing all customers.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.lookalike_audiences",
+                "source_url": "https://www.facebook.com/business/help/164749007013531",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Lookalike Audiences",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "use_cases",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Use it when you want prospecting reach beyond people who already know you and you have a source audience that represents the customers you most want more of.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.lookalike_audiences",
+                "source_url": "https://www.facebook.com/business/help/164749007013531",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Lookalike Audiences",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Do not rely on it when your ads are about housing, employment or financial products and services. For advertisers based in or reaching the US, and those reaching Canada and certain European countries, lookalike audiences are limited or unavailable for these ads.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.special_categories",
+                "source_url": "https://www.facebook.com/business/help/298000447747885",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Choose a Special Ad Category",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              },
+              {
+                "source_id": "meta.lookalike_audiences",
+                "source_url": "https://www.facebook.com/business/help/164749007013531",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Lookalike Audiences",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Expect fewer options for audiences that include people under 18 (or older in some countries), and possible effects on campaigns reaching the European Region because of evolving privacy rules.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.lookalike_audiences",
+                "source_url": "https://www.facebook.com/business/help/164749007013531",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Lookalike Audiences",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Ads about social issues, elections or politics are treated separately: they carry authorisation and special ad category requirements, and in the EU you cannot create or edit them. Meta's page ties lookalike limits to housing, employment and financial ads, not to this category.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.special_categories",
+                "source_url": "https://www.facebook.com/business/help/298000447747885",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Choose a Special Ad Category",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "setup",
+        "summary": "Meta documents the first steps of creating a lookalike. The screens for choosing the source audience and the percentage range are not described in the material available, so the path stops there.",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Open Audience in Meta's advertising tools, or start from the Audience section in Ads Manager ad creation.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.lookalike",
+                "source_url": "https://www.facebook.com/business/help/465262276878947",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a Lookalike Audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Select Create audience, then Lookalike audience. If you have never created an audience, select Create a Lookalike Audience.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.lookalike",
+                "source_url": "https://www.facebook.com/business/help/465262276878947",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a Lookalike Audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Choose your source audience and percentage range. Meta describes the range choice but the exact on-screen steps are not documented here.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.lookalike_audiences",
+                "source_url": "https://www.facebook.com/business/help/164749007013531",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Lookalike Audiences",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Return to Audience and find the new lookalike, then check its Status. Add it to an ad set to see its estimated size, which uses the ad set's locations.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.lookalike",
+                "source_url": "https://www.facebook.com/business/help/465262276878947",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a Lookalike Audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "kpis",
+        "summary": "",
+        "status": "inferred",
+        "claims": [
+          {
+            "text": "Cost per acquisition: if your source audience reflects high-value customers, a tight percentage range may lower CPA by concentrating on closer matches. The trade-off is smaller reach and faster audience fatigue. Meta does not promise a result.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.lookalike_audiences",
+                "source_url": "https://www.facebook.com/business/help/164749007013531",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Lookalike Audiences",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Reach and new-customer volume: a larger percentage range may widen reach and scale spend, but the audience looks less like your source, so conversion rate and cost per result may worsen.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.lookalike_audiences",
+                "source_url": "https://www.facebook.com/business/help/164749007013531",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Lookalike Audiences",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Conversion rate: building the source from your best customers rather than all customers may lift it, at the cost of a smaller source that takes more effort to assemble. Results are attributed, not proven incremental.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.lookalike_audiences",
+                "source_url": "https://www.facebook.com/business/help/164749007013531",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Lookalike Audiences",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "relationships",
+        "summary": "Each other platform has a similar-audience tool, but the mechanics and limits differ.",
+        "status": "documented",
+        "claims": []
+      },
+      {
+        "kind": "sources",
+        "summary": "Source checked: 2026-11-18.",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Meta Business Help Centre — About Lookalike Audiences: https://www.facebook.com/business/help/164749007013531",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.lookalike_audiences",
+                "source_url": "https://www.facebook.com/business/help/164749007013531",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Lookalike Audiences",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta Business Help Centre — Create a Lookalike Audience: https://www.facebook.com/business/help/465262276878947",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.lookalike",
+                "source_url": "https://www.facebook.com/business/help/465262276878947",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create a Lookalike Audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta Business Help Centre — Choose a Special Ad Category: https://www.facebook.com/business/help/298000447747885",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.special_categories",
+                "source_url": "https://www.facebook.com/business/help/298000447747885",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Choose a Special Ad Category",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "feature_id": "pin.actalike-audiences",
+        "name": "Actalike audiences",
+        "vendor": "Pinterest",
+        "kind": "equivalent_for_use",
+        "difference": "Pinterest lets you pick an actalike country and a percentage range, and excludes the source audience from the new audience. Meta takes location from the ad set instead and its page does not describe source exclusion.",
+        "context": "Both find new people similar to an existing audience for prospecting.",
+        "evidence": [
+          {
+            "source_id": "pinterest.audience.targeting_setup",
+            "source_url": "https://help.pinterest.com/en/business/article/audience-targeting",
+            "locator": null,
+            "source_site": "Pinterest Help Centre",
+            "source_title": "Set up audience targeting",
+            "raw_sha256": null,
+            "cleaned_sha256": null
+          }
+        ],
+        "status": "documented"
+      },
+      {
+        "feature_id": "tt.lookalike-audiences",
+        "name": "Lookalike Audiences",
+        "vendor": "TikTok",
+        "kind": "partial_alternative",
+        "difference": "TikTok documents only that audiences can be created from a Custom Audience for prospecting. It publishes no detail here on size controls or restrictions, so you cannot assume Meta's percentage range or special-category limits apply.",
+        "context": "Same name and prospecting idea; match quality beyond that is not documented.",
+        "evidence": [
+          {
+            "source_id": "tiktok.custom_audiences",
+            "source_url": "https://ads.tiktok.com/help/article/custom-audiences?lang=en",
+            "locator": null,
+            "source_site": "TikTok Ads Help Center",
+            "source_title": "About Custom Audiences",
+            "raw_sha256": null,
+            "cleaned_sha256": null
+          }
+        ],
+        "status": "documented"
+      },
+      {
+        "feature_id": "ga.lookalike-segments",
+        "name": "Lookalike segments (Demand Gen)",
+        "vendor": "Google Ads",
+        "kind": "partial_alternative",
+        "difference": "In Demand Gen the seed list acts as a signal for Google's models, which may reach beyond similarity thresholds. Meta's lookalike is bounded by the percentage range you choose. Google lets you opt out to keep the original behaviour as a targeting constraint.",
+        "context": "Demand Gen campaigns only.",
+        "evidence": [
+          {
+            "source_id": "google.lookalike_segments",
+            "source_url": "https://support.google.com/google-ads/answer/13541369?hl=en",
+            "locator": null,
+            "source_site": "Google Ads Help",
+            "source_title": "Use Lookalike segments to grow your audience",
+            "raw_sha256": null,
+            "cleaned_sha256": null
+          }
+        ],
+        "status": "documented"
+      }
+    ],
+    "dependencies": {
+      "source_versions": {
+        "meta.guide.lookalike": "f1a23d2d3a2381f9a37622289636133338510c625114c699df117db313a55652+f1a23d2d3a2381f9a37622289636133338510c625114c699df117db313a55652",
+        "meta.guide.special_categories": "4f3d9c55f689520b3104ee232dfba6d8b822fe60670c22a3429b59596a08c76b+4f3d9c55f689520b3104ee232dfba6d8b822fe60670c22a3429b59596a08c76b",
+        "meta.guide.special_targeting": "dc874cbb85f57b4ee8f42b358cf1d439072dc6ee389bcfc2ce1f5c9371576e10+dc874cbb85f57b4ee8f42b358cf1d439072dc6ee389bcfc2ce1f5c9371576e10",
+        "meta.lookalike_audiences": "fb2a06c5ffa2ddd22fc6369c4fbe3d576586262813b17675dc344de4730bf1d9+fb2a06c5ffa2ddd22fc6369c4fbe3d576586262813b17675dc344de4730bf1d9+fb2a06c5ffa2ddd22fc6369c4fbe3d576586262813b17675dc344de4730bf1d9+fb2a06c5ffa2ddd22fc6369c4fbe3d576586262813b17675dc344de4730bf1d9+fb2a06c5ffa2ddd22fc6369c4fbe3d576586262813b17675dc344de4730bf1d9+fb2a06c5ffa2ddd22fc6369c4fbe3d576586262813b17675dc344de4730bf1d9+fb2a06c5ffa2ddd22fc6369c4fbe3d576586262813b17675dc344de4730bf1d9"
+      },
+      "grouping_version": "2026-12-08",
+      "prompt_version": "writer-shared-579f20b9065c",
+      "schema_version": "2",
+      "model": "claude-code:sonnet",
+      "verifier_model": "deepseek/deepseek-v4.1-flash",
+      "verifier_prompt_version": "verifier-v4",
+      "section_prompt_versions": {
+        "definition": "writer-definition-5bc7cc283105",
+        "kpis": "writer-kpis-fcfc751f8359",
+        "mechanism": "writer-mechanism-e4408a5399ab",
+        "relationships": "writer-relationships-ecfd6985fb41",
+        "setup": "writer-setup-3d1f6a765fad",
+        "sources": "writer-sources-0dd311f7372a",
+        "use_cases": "writer-use-cases-fcfc751f8359"
+      },
+      "related_feature_ids": []
+    },
+    "schema_version": 1,
+    "generated_at": "2026-12-15T03:30:25.995937Z",
+    "source_checked_at": "2026-11-18T07:53:57.111708Z",
+    "verified_at": "2026-12-15T03:30:25.995937Z"
+  }
+}

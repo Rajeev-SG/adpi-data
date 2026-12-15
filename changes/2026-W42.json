@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "week": "2026-W42",
+  "generated_at": "2026-12-14T06:33:01.938704+00:00",
+  "feed_cap": 20,
+  "events": [
+    {
+      "platform": "Demand Gen",
+      "fact_id": "google.lookalike_segments.lookalike-reach-slider",
+      "name": "Lookalike reach slider",
+      "change_kind": "deprecation_migration",
+      "summary": "Lookalike reach slider: source now states \"Reach slider with narrow, balanced, and broad levels. Under the Lookalike-as-a-suggestion update it no longer functions as a targeting constraint restricting re\".",
+      "source_url": "https://support.google.com/google-ads/answer/13541369?hl=en",
+      "week": "2026-W42",
+      "first_observed": "2026-10-05"
+    },
+    {
+      "platform": "Paid Media",
+      "fact_id": "pinterest.audience.customer_lists_api.sha-256-record-hashing",
+      "name": "SHA-256 record hashing",
+      "change_kind": "capability_added",
+      "summary": "SHA-256 record hashing: first documented as live.",
+      "source_url": "https://developers.pinterest.com/docs/work-with-targets-and-audiences/create-audiences/",
+      "week": "2026-W42",
+      "first_observed": "2026-10-12"
+    }
+  ],
+  "counts": {
+    "considered": 639,
+    "published": 2,
+    "noise": 311,
+    "bulk_run": 164,
+    "flip": 0,
+    "unstable": 0,
+    "unevidenced": 162,
+    "no_source": 0,
+    "over_cap": 0
+  }
+}

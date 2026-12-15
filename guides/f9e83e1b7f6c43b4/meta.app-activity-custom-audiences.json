@@ -1,0 +1,528 @@
+{
+  "schema_version": 1,
+  "release": "f9e83e1b7f6c43b4",
+  "guide": {
+    "feature_id": "meta.app-activity-custom-audiences",
+    "name": "App activity Custom Audiences",
+    "vendor": "Meta",
+    "platform": "Paid Social",
+    "capability_ids": [
+      "meta.custom_audiences.app-activity-custom-audience"
+    ],
+    "sections": [
+      {
+        "kind": "definition",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "An app activity Custom Audience is a list of people built from what they do in your app, such as opening it or making a purchase. It is a signal that steers who Meta shows ads to. Your app must already be measuring events, or there is nothing to build from.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.app_audience",
+                "source_url": "https://www.facebook.com/business/help/285857478228227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create an app activity custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "It is one of the Custom Audience types you create from your own sources, and the data reaches Meta through the Meta SDK in your app.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.custom_audiences",
+                "source_url": "https://www.facebook.com/business/help/744354708981227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About custom audiences",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              },
+              {
+                "source_id": "meta.guide.app_audience",
+                "source_url": "https://www.facebook.com/business/help/285857478228227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create an app activity custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "mechanism",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "You choose an app and the app events to base the audience on. You can include people who completed any listed event and exclude people who completed others, for example include app openers but exclude in-app purchasers.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.app_audience",
+                "source_url": "https://www.facebook.com/business/help/285857478228227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create an app activity custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Audience retention sets how far back Meta looks for the event, for example the past 30 days. The events offered in the menu are the ones your app is already set up to measure.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.app_audience",
+                "source_url": "https://www.facebook.com/business/help/285857478228227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create an app activity custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "The audience can be used immediately, but past users who logged a matching event may take up to an hour to appear. Audience size may be lower than expected because some events from iOS 14 users may be missing. Using the audience as a Lookalike source does not shrink the lookalike.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.app_audience",
+                "source_url": "https://www.facebook.com/business/help/285857478228227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create an app activity custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "use_cases",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Use it when you run a traffic or sales objective for app engagement and want to reach people who have already installed your app or taken a specific in-app action.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.app_audience",
+                "source_url": "https://www.facebook.com/business/help/285857478228227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create an app activity custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Use it when you want to exclude people who have already completed an event, such as an in-app purchase, from a campaign.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.app_audience",
+                "source_url": "https://www.facebook.com/business/help/285857478228227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create an app activity custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Do not rely on it when your app does not measure events through the Meta SDK, when you need exact audience counts for iOS 14 users, or when the audience includes under-18s, where audience options are limited.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.app_audience",
+                "source_url": "https://www.facebook.com/business/help/285857478228227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create an app activity custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Do not rely on it as a hard targeting restriction in an App promotion campaign using Advantage+ app campaign. There it can only be added as an audience suggestion, which Meta uses as guidance.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.app_audience",
+                "source_url": "https://www.facebook.com/business/help/285857478228227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create an app activity custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "setup",
+        "summary": "This path is for an App promotion campaign. Other objectives may differ, and Meta documents only this route.",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Open Meta Ads Manager.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.app_audience",
+                "source_url": "https://www.facebook.com/business/help/285857478228227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create an app activity custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Select App promotion as the ad objective, then click Continue.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.app_audience",
+                "source_url": "https://www.facebook.com/business/help/285857478228227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create an app activity custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Complete the ad creation steps until you reach the Audience section at ad set level.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.app_audience",
+                "source_url": "https://www.facebook.com/business/help/285857478228227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create an app activity custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "In the Audience section, click Add suggestions. For this campaign the custom audience can only be used as a suggestion.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.app_audience",
+                "source_url": "https://www.facebook.com/business/help/285857478228227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create an app activity custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Under Suggest an audience, hover over Custom audience inclusions and click the Edit icon.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.app_audience",
+                "source_url": "https://www.facebook.com/business/help/285857478228227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create an app activity custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Click Create new, choose Custom audience, select App activity as the source, then click Next.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.app_audience",
+                "source_url": "https://www.facebook.com/business/help/285857478228227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create an app activity custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Use the Source and Events drop-downs to pick the app and events. Optionally click Include more people or Exclude people. You need ad account rights to the app.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.app_audience",
+                "source_url": "https://www.facebook.com/business/help/285857478228227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create an app activity custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Under Audience retention, set how far back to look, then enter an Audience name and click Create audience.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.app_audience",
+                "source_url": "https://www.facebook.com/business/help/285857478228227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create an app activity custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "To check the audience size later, open Audiences in Meta Ads Manager.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.app_audience",
+                "source_url": "https://www.facebook.com/business/help/285857478228227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create an app activity custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "kpis",
+        "summary": "",
+        "status": "inferred",
+        "claims": [
+          {
+            "text": "Cost per app event or purchase: if the audience holds people close to the action you want, such as installers who have not purchased, your ads may reach people more likely to act, which could lower cost per result. The trade-off is a smaller pool, which can raise frequency and limit scale. Meta publishes no uplift figures.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.guide.app_audience",
+                "source_url": "https://www.facebook.com/business/help/285857478228227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create an app activity custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Wasted spend: excluding people who already completed an event, such as a purchase, can cut spend on people who have already converted. The cost is that missing iOS 14 events may leave some of them in your audience.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.guide.app_audience",
+                "source_url": "https://www.facebook.com/business/help/285857478228227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create an app activity custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Audience size and reach: shorter retention windows and narrow events give a more recent but smaller audience. Longer windows give more reach but a weaker signal of current intent.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.guide.app_audience",
+                "source_url": "https://www.facebook.com/business/help/285857478228227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create an app activity custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "sources",
+        "summary": "Source checked: 2026-11-30.",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Meta Business Help Centre — Create an app activity custom audience: https://www.facebook.com/business/help/285857478228227",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.app_audience",
+                "source_url": "https://www.facebook.com/business/help/285857478228227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Create an app activity custom audience",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta Business Help Centre — About custom audiences: https://www.facebook.com/business/help/744354708981227",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.custom_audiences",
+                "source_url": "https://www.facebook.com/business/help/744354708981227",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About custom audiences",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "relationships",
+        "summary": "See the relationships listed below.",
+        "status": "documented",
+        "claims": []
+      }
+    ],
+    "relationships": [
+      {
+        "feature_id": "tt.custom-audiences",
+        "name": "Custom Audiences",
+        "vendor": "TikTok",
+        "kind": "partial_alternative",
+        "difference": "TikTok Custom Audiences cover several sources: file upload, website or app activity, TikTok engagement and audience activation partners. App activity is one option among them, not a dedicated audience type as it is on Meta.",
+        "context": "Use it for app retargeting, excluding recent customers or building lookalikes on TikTok. TikTok documents no event or retention detail in its overview.",
+        "evidence": [
+          {
+            "source_id": "tiktok.custom_audiences",
+            "source_url": "https://ads.tiktok.com/help/article/custom-audiences?lang=en",
+            "locator": null,
+            "source_site": "TikTok Ads Help Center",
+            "source_title": "About Custom Audiences",
+            "raw_sha256": null,
+            "cleaned_sha256": null
+          }
+        ],
+        "status": "documented"
+      },
+      {
+        "feature_id": "ga.custom-segments",
+        "name": "Custom segments",
+        "vendor": "Google Ads",
+        "kind": "related_not_equivalent",
+        "difference": "Custom segments are built from keywords, URLs and apps related to your product, to reach people likely to be interested. They are not built from your own app's event data.",
+        "context": "Use them for interest-based reach, not for retargeting people who acted in your app.",
+        "evidence": [
+          {
+            "source_id": "google.ads.audience_segments",
+            "source_url": "https://support.google.com/google-ads/answer/2497941?hl=en",
+            "locator": null,
+            "source_site": "Google Ads Help",
+            "source_title": "About audience segments",
+            "raw_sha256": null,
+            "cleaned_sha256": null
+          }
+        ],
+        "status": "documented"
+      },
+      {
+        "feature_id": "pin.website-visitor-audiences",
+        "name": "Website visitor audiences",
+        "vendor": "Pinterest",
+        "kind": "related_not_equivalent",
+        "difference": "Pinterest's visitor retargeting is built from site event tags or pages visited, with a lookback window in days. It is not built from in-app events.",
+        "context": "Use it for site-based retargeting. The Pinterest page checked documents no app-activity audience.",
+        "evidence": [
+          {
+            "source_id": "pinterest.audience.targeting_setup",
+            "source_url": "https://help.pinterest.com/en/business/article/audience-targeting",
+            "locator": null,
+            "source_site": "Pinterest Help Centre",
+            "source_title": "Set up audience targeting",
+            "raw_sha256": null,
+            "cleaned_sha256": null
+          }
+        ],
+        "status": "documented"
+      }
+    ],
+    "dependencies": {
+      "source_versions": {
+        "meta.custom_audiences": "97bfe56148f6d3fc19f61c5e8631f2f61a75bf657de0c361b732bb1687ffca5e+97bfe56148f6d3fc19f61c5e8631f2f61a75bf657de0c361b732bb1687ffca5e+97bfe56148f6d3fc19f61c5e8631f2f61a75bf657de0c361b732bb1687ffca5e",
+        "meta.guide.app_audience": "7db008b78632b24d5e89f7ffab0c04f192e495d60d5ba8831c11b0850d579b0c+7db008b78632b24d5e89f7ffab0c04f192e495d60d5ba8831c11b0850d579b0c"
+      },
+      "grouping_version": "2026-12-08",
+      "prompt_version": "writer-shared-579f20b9065c",
+      "schema_version": "2",
+      "model": "claude-code:sonnet",
+      "verifier_model": "deepseek/deepseek-v4.1-flash",
+      "verifier_prompt_version": "verifier-v4",
+      "section_prompt_versions": {
+        "definition": "writer-definition-5bc7cc283105",
+        "kpis": "writer-kpis-fcfc751f8359",
+        "mechanism": "writer-mechanism-e4408a5399ab",
+        "relationships": "writer-relationships-ecfd6985fb41",
+        "setup": "writer-setup-3d1f6a765fad",
+        "sources": "writer-sources-0dd311f7372a",
+        "use_cases": "writer-use-cases-fcfc751f8359"
+      },
+      "related_feature_ids": []
+    },
+    "schema_version": 1,
+    "generated_at": "2026-12-15T03:30:25.995937Z",
+    "source_checked_at": "2026-11-30T06:08:29.620223Z",
+    "verified_at": "2026-12-15T03:30:25.995937Z"
+  }
+}

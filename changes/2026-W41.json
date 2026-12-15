@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "week": "2026-W41",
+  "generated_at": "2026-12-14T06:33:01.938704+00:00",
+  "feed_cap": 20,
+  "events": [
+    {
+      "platform": "Search",
+      "fact_id": "google.search.text_ads.text-ads",
+      "name": "Text ads",
+      "change_kind": "deprecation_migration",
+      "summary": "Text ads: source now states \"Ad format on the Search Network that shows above and below Google search results and consists of a display URL, headline text, and description text. The page's\".",
+      "source_url": "https://support.google.com/google-ads/answer/1704389?hl=en",
+      "week": "2026-W41",
+      "first_observed": "2026-09-20"
+    },
+    {
+      "platform": "Search",
+      "fact_id": "google.search.brand_exclusions.brand-exclusions-for-search-campaigns",
+      "name": "Brand exclusions for Search campaigns",
+      "change_kind": "maturity_change",
+      "summary": "Brand exclusions for Search campaigns: maturity changed from live to migrating.",
+      "source_url": "https://support.google.com/google-ads/answer/14505308?hl=en",
+      "week": "2026-W41",
+      "first_observed": "2026-09-16"
+    },
+    {
+      "platform": "Demand Gen",
+      "fact_id": "google.lookalike_segments.lookalike-suggestion-opt-out",
+      "name": "Lookalike suggestion opt-out",
+      "change_kind": "maturity_change",
+      "summary": "Lookalike suggestion opt-out: maturity changed from live to migrating.",
+      "source_url": "https://support.google.com/google-ads/answer/13541369?hl=en",
+      "week": "2026-W41",
+      "first_observed": "2026-09-20"
+    },
+    {
+      "platform": "Search",
+      "fact_id": "google.search.brand_inclusions.ad-group-level-brand-inclusions",
+      "name": "Ad group level brand inclusions",
+      "change_kind": "maturity_change",
+      "summary": "Ad group level brand inclusions: maturity changed from migrating to live.",
+      "source_url": "https://support.google.com/google-ads/answer/14453047?hl=en",
+      "week": "2026-W41",
+      "first_observed": "2026-09-20"
+    },
+    {
+      "platform": "Search",
+      "fact_id": "google.search.text_ads.display-url-with-path-fields",
+      "name": "Display URL with path fields",
+      "change_kind": "maturity_change",
+      "summary": "Display URL with path fields: maturity changed from live to deprecated.",
+      "source_url": "https://support.google.com/google-ads/answer/1704389?hl=en",
+      "week": "2026-W41",
+      "first_observed": "2026-09-20"
+    },
+    {
+      "platform": "Search Ads Campaign",
+      "fact_id": "tiktok.search.topsearch.topsearch",
+      "name": "TopSearch",
+      "change_kind": "capability_added",
+      "summary": "TopSearch: first documented as allowlist, markets AU, BR, CA, EG, FR, DE, ID, IT, JP, MY, MX, PH, SA, SG, ES, TH, TR, GB, US, VN.",
+      "source_url": "https://ads.tiktok.com/resources/help/article/about-topsearch?lang=en",
+      "week": "2026-W41",
+      "first_observed": "2026-10-05"
+    }
+  ],
+  "counts": {
+    "considered": 1306,
+    "published": 6,
+    "noise": 551,
+    "bulk_run": 553,
+    "flip": 0,
+    "unstable": 1,
+    "unevidenced": 195,
+    "no_source": 0,
+    "over_cap": 0
+  }
+}

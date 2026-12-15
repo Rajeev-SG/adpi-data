@@ -1,0 +1,445 @@
+{
+  "schema_version": 1,
+  "release": "f9e83e1b7f6c43b4",
+  "guide": {
+    "feature_id": "meta.advantage-plus-placements",
+    "name": "Advantage+ placements",
+    "vendor": "Meta",
+    "platform": "Paid Social",
+    "capability_ids": [
+      "meta.business.reels.advantage-placements"
+    ],
+    "sections": [
+      {
+        "kind": "definition",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Advantage+ placements is a placement option in Meta Ads Manager that lets Meta decide where your ads are published, rather than you choosing each placement. The easy mistake is judging individual placements by their own cost and switching some off.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.business.reels",
+                "source_url": "https://www.facebook.com/business/help/437348354643456",
+                "locator": "You can also select **Advantage+ placements** to publish Facebook reel overlay ads.",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About ads on Reels",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              },
+              {
+                "source_id": "meta.guide.placements",
+                "source_url": "https://www.facebook.com/business/help/965529646866485",
+                "locator": "Understanding per-placement cost differences",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Advantage+ placements",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "It is a delivery automation choice, not a signal. Choosing it hands placement decisions to Meta; choosing placements manually keeps them with you.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.business.reels",
+                "source_url": "https://www.facebook.com/business/help/437348354643456",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About ads on Reels",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "It can include Facebook reel overlay ads, the banner ads shown over reels in the Reels tab.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.business.reels",
+                "source_url": "https://www.facebook.com/business/help/437348354643456",
+                "locator": "How to control where Facebook reel overlay ads appear",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About ads on Reels",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "mechanism",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Meta's delivery system aims for the most optimisation events at the lowest average cost overall, not the lowest cost within each placement.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.placements",
+                "source_url": "https://www.facebook.com/business/help/965529646866485",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Advantage+ placements",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "It looks across all available opportunities in all placements and picks the cheapest ones, without regard to each placement's average cost per optimisation event.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.placements",
+                "source_url": "https://www.facebook.com/business/help/965529646866485",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Advantage+ placements",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta's worked example: with USD 27, three placements return nine events at USD 3 each. Switching off the placement that looked dearest returns eight events for USD 26, or USD 3.25 each. A higher per-placement cost does not by itself mean inefficiency.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.placements",
+                "source_url": "https://www.facebook.com/business/help/965529646866485",
+                "locator": "Understanding per-placement cost differences",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Advantage+ placements",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Placement availability depends on your objective. Meta lists which placements and formats each objective supports, and Ads Manager may not show every placement the API supports.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.placement_objectives",
+                "source_url": "https://www.facebook.com/business/help/279271845888065",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Available ad placements for marketing objectives",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "use_cases",
+        "summary": "",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Use it when you bid with the highest volume strategy. Meta recommends Advantage+ placements, or placements with Advantage+ on, for that strategy.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.placements",
+                "source_url": "https://www.facebook.com/business/help/965529646866485",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Advantage+ placements",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Use it when you want Facebook reel overlay ads to be eligible for delivery without selecting that placement yourself.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.business.reels",
+                "source_url": "https://www.facebook.com/business/help/437348354643456",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About ads on Reels",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Do not rely on it when you need ads to run only in named placements, such as keeping out a placement for brand reasons. Meta documents the choice as letting it decide, so it does not guarantee any single placement is excluded.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.business.reels",
+                "source_url": "https://www.facebook.com/business/help/437348354643456",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About ads on Reels",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Do not rely on per-placement cost in reports to decide what to turn off. Meta shows that removing a placement with a higher average cost can raise your overall cost.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.placements",
+                "source_url": "https://www.facebook.com/business/help/965529646866485",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Advantage+ placements",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "setup",
+        "summary": "Meta documents only the placement choice in Ads Manager. The campaign or ad set level, exact labels around it and any defaults are not documented in the pages Meta supplied here, so the steps stop there.",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "In Meta Ads Manager, open the Placements section.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.business.reels",
+                "source_url": "https://www.facebook.com/business/help/437348354643456",
+                "locator": "How to control where Facebook reel overlay ads appear",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About ads on Reels",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Select Advantage+ placements so Meta decides where your ads are published, including Facebook reel overlay ads.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.business.reels",
+                "source_url": "https://www.facebook.com/business/help/437348354643456",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About ads on Reels",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "kpis",
+        "summary": "",
+        "status": "inferred",
+        "claims": [
+          {
+            "text": "Cost per optimisation event (such as CPA): it may fall if Meta finds cheaper opportunities across more placements than you would have chosen. The trade-off is less control over where spend lands, and some placements will cost more per event than others.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.guide.placements",
+                "source_url": "https://www.facebook.com/business/help/965529646866485",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Advantage+ placements",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Optimisation event volume: with a fixed budget, a wider pool of opportunities can yield more events, as in Meta's example of nine events against eight. This is an illustration, not a promised uplift.",
+            "status": "inferred",
+            "evidence": [
+              {
+                "source_id": "meta.guide.placements",
+                "source_url": "https://www.facebook.com/business/help/965529646866485",
+                "locator": "Understanding per-placement cost differences",
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Advantage+ placements",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Per-placement average cost is a reporting view, not a target. Cutting a placement because its figure looks high can lift your overall cost.",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.placements",
+                "source_url": "https://www.facebook.com/business/help/965529646866485",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Advantage+ placements",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "kind": "relationships",
+        "summary": "Two other-platform features are comparable in part; neither is a like-for-like match.",
+        "status": "documented",
+        "claims": []
+      },
+      {
+        "kind": "sources",
+        "summary": "Source checked: 2026-11-15.",
+        "status": "documented",
+        "claims": [
+          {
+            "text": "Meta Business Help Centre — About ads on Reels: https://www.facebook.com/business/help/437348354643456",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.business.reels",
+                "source_url": "https://www.facebook.com/business/help/437348354643456",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About ads on Reels",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta Business Help Centre — About Advantage+ placements: https://www.facebook.com/business/help/965529646866485",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.placements",
+                "source_url": "https://www.facebook.com/business/help/965529646866485",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "About Advantage+ placements",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          },
+          {
+            "text": "Meta Business Help Centre — Available ad placements for marketing objectives: https://www.facebook.com/business/help/279271845888065",
+            "status": "documented",
+            "evidence": [
+              {
+                "source_id": "meta.guide.placement_objectives",
+                "source_url": "https://www.facebook.com/business/help/279271845888065",
+                "locator": null,
+                "source_site": "Meta Business Help Centre",
+                "source_title": "Available ad placements for marketing objectives",
+                "raw_sha256": null,
+                "cleaned_sha256": null
+              }
+            ],
+            "conditions": []
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "feature_id": "tt.automatic-placement",
+        "name": "Automatic placement (Smart+)",
+        "vendor": "TikTok",
+        "kind": "partial_alternative",
+        "difference": "TikTok sets automatic placement by default for Smart+ ad groups and selects placements unless you switch to Select placement. TikTok's page does not document Meta's cost-optimisation behaviour or reel overlay coverage.",
+        "context": "Use it as the nearest TikTok counterpart for letting the platform choose placements. It is partial because defaults and scope are documented only for Smart+ ad groups.",
+        "evidence": [
+          {
+            "source_id": "tiktok.smart_plus.updates",
+            "source_url": "https://ads.tiktok.com/resources/help/article/about-updates-to-smart-plus?lang=en",
+            "locator": null,
+            "source_site": "TikTok Ads Help Center",
+            "source_title": "About upgrades to Smart+",
+            "raw_sha256": null,
+            "cleaned_sha256": null
+          }
+        ],
+        "status": "documented"
+      },
+      {
+        "feature_id": "ga.youtube-shorts-placements",
+        "name": "YouTube Shorts placements (Demand Gen)",
+        "vendor": "Google Ads",
+        "kind": "related_not_equivalent",
+        "difference": "In Demand Gen manual channel selection you can choose YouTube Shorts as a channel yourself. That is a manual choice of one channel, whereas Advantage+ placements hands the choice to Meta.",
+        "context": "Compare it when planning vertical video, for example serving creator video only on Shorts. It does not replace Meta's automated placement.",
+        "evidence": [
+          {
+            "source_id": "google.demand_gen.channels",
+            "source_url": "https://support.google.com/google-ads/answer/15973205?hl=en",
+            "locator": null,
+            "source_site": "Google Ads Help",
+            "source_title": "Demand Gen channel controls",
+            "raw_sha256": null,
+            "cleaned_sha256": null
+          }
+        ],
+        "status": "documented"
+      }
+    ],
+    "dependencies": {
+      "source_versions": {
+        "meta.business.reels": "e1c180ed14ca9c8baf9342ea0473c7eeb6e9a77b26f4702844fcefc5fcde40e4+e1c180ed14ca9c8baf9342ea0473c7eeb6e9a77b26f4702844fcefc5fcde40e4+e1c180ed14ca9c8baf9342ea0473c7eeb6e9a77b26f4702844fcefc5fcde40e4",
+        "meta.guide.placement_objectives": "5f502fc00df5a4613805aa7892f2f96ede9e53a7ff1df947d7c3f75665427b82+5f502fc00df5a4613805aa7892f2f96ede9e53a7ff1df947d7c3f75665427b82",
+        "meta.guide.placements": "d7b19703f595e90eabbd28b5ec1e5ef623424d08974c9d10e11c8e535db46cdd+d7b19703f595e90eabbd28b5ec1e5ef623424d08974c9d10e11c8e535db46cdd"
+      },
+      "grouping_version": "2026-11-17",
+      "prompt_version": "writer-shared-579f20b9065c",
+      "schema_version": "2",
+      "model": "claude-code:sonnet",
+      "verifier_model": "deepseek/deepseek-v4.1-flash",
+      "verifier_prompt_version": "verifier-v4",
+      "section_prompt_versions": {
+        "definition": "writer-definition-5bc7cc283105",
+        "kpis": "writer-kpis-fcfc751f8359",
+        "mechanism": "writer-mechanism-e4408a5399ab",
+        "relationships": "writer-relationships-ecfd6985fb41",
+        "setup": "writer-setup-3d1f6a765fad",
+        "sources": "writer-sources-0dd311f7372a",
+        "use_cases": "writer-use-cases-fcfc751f8359"
+      },
+      "related_feature_ids": []
+    },
+    "schema_version": 1,
+    "generated_at": "2026-12-08T21:29:36.853580Z",
+    "source_checked_at": "2026-11-15T22:30:36.891800Z",
+    "verified_at": "2026-12-08T21:29:36.853580Z"
+  }
+}

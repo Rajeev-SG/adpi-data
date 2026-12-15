@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "week": "2026-W39",
+  "generated_at": "2026-12-14T06:33:01.938704+00:00",
+  "feed_cap": 20,
+  "events": [
+    {
+      "platform": "Google Ads",
+      "fact_id": "google.enhanced_conversions.leads.enhanced-conversions-for-leads",
+      "name": "Enhanced conversions for leads",
+      "change_kind": "maturity_change",
+      "summary": "Enhanced conversions for leads: maturity changed from live to migrating.",
+      "source_url": "https://support.google.com/google-ads/answer/15713840?hl=en",
+      "week": "2026-W39",
+      "first_observed": "2026-09-20"
+    }
+  ],
+  "counts": {
+    "considered": 481,
+    "published": 1,
+    "noise": 194,
+    "bulk_run": 201,
+    "flip": 1,
+    "unstable": 0,
+    "unevidenced": 84,
+    "no_source": 0,
+    "over_cap": 0
+  }
+}

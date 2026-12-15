@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "week": "2026-W43",
+  "generated_at": "2026-12-14T06:33:01.938704+00:00",
+  "feed_cap": 20,
+  "events": [
+    {
+      "platform": "Paid Media",
+      "fact_id": "pinterest.formats.premiere_spotlight.premiere-spotlight-on-search",
+      "name": "Premiere Spotlight on search",
+      "change_kind": "market_eligibility_change",
+      "summary": "Premiere Spotlight on search: market availability changed from AE, AR, AT, AU, BE, BR, CA, CH, CL, CO, DE, ES, FR, ID, IN, IT, JP, KR, MX, NL, PE, PH, PL, PT, SA, SE, TH, TR, GB, US, VN to US, GB, CA, DE, FR, AU, JP, ES, IT, NL, BR, MX, AR, CO, CL, PE, CH, BE, AT, SE, PT, PL, AE, SA, TR, IN, ID, PH, TH, VN, KR, DK, NO, IE, FI, SG, ZA, MY, TW, EG.",
+      "source_url": "https://help.pinterest.com/en-gb/business/article/premiere-spotlight",
+      "week": "2026-W43",
+      "first_observed": "2026-09-16"
+    },
+    {
+      "platform": "Paid Media",
+      "fact_id": "pinterest.formats.premiere_spotlight.premiere-spotlight-on-home",
+      "name": "Premiere Spotlight on home",
+      "change_kind": "market_eligibility_change",
+      "summary": "Premiere Spotlight on home: market availability changed from AE, AR, AT, AU, BE, BR, CA, CH, CL, CO, DE, ES, FR, ID, IN, IT, JP, KR, MX, NL, PE, PH, PL, PT, SA, SE, TH, TR, GB, US, VN to US, GB, CA, DE, FR, AU, JP, ES, IT, NL, BR, MX, AR, CO, CL, PE, CH, BE, AT, SE, PT, PL, AE, SA, TR, IN, ID, PH, TH, VN, KR, DK, NO, IE, FI, SG, ZA, MY, TW, EG.",
+      "source_url": "https://help.pinterest.com/en-gb/business/article/premiere-spotlight",
+      "week": "2026-W43",
+      "first_observed": "2026-09-20"
+    }
+  ],
+  "counts": {
+    "considered": 427,
+    "published": 2,
+    "noise": 256,
+    "bulk_run": 102,
+    "flip": 0,
+    "unstable": 3,
+    "unevidenced": 64,
+    "no_source": 0,
+    "over_cap": 0
+  }
+}
